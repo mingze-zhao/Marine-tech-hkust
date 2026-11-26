@@ -1,0 +1,126 @@
+Input sensor was set to: Stereo-DVL
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Creation of new map with id: 0
+P1: 200
+P2: 400
+correlation_window_size: 15
+disp12MaxDiff: 0
+disparity_range: 64
+min_disparity: 0
+prefilter_cap: 31
+prefilter_size: 9
+speckle_range: 1
+speckle_size: 1000
+texture_threshold: 1000
+uniqueness_ratio: 30
+Seq. Name: 
+
+Camera Parameters: 
+set image scale: 1
+- Camera: Pinhole
+- fx: 655
+- fy: 655
+- cx: 306
+- cy: 256
+- k1: 0
+- k2: 0
+- p1: 0
+- p2: 0
+- fps: 20
+- color order: BGR (ignored if grayscale)
+
+Depth Threshold (Close/Far Points): 4.21559
+
+ORB Extractor Parameters: 
+- Number of Features: 1000
+- Scale Levels: 8
+- Scale Factor: 1.2
+- Initial Fast Threshold: 15
+- Minimum Fast Threshold: 3
+
+DVL beam orientation Alpha: [1.178;
+ 1.178;
+ 1.178;
+ 1.178]
+DVL beam orientation Beta: [0.78539997;
+ 0.78539997;
+ 0.78539997;
+ 0.78539997]
+Left camera to Imu Transform (Tbc): 
+[]
+
+IMU frequency: 200 Hz
+IMU gyro noise: 0.001 rad/s/sqrt(Hz)
+IMU gyro walk: 1e-05 rad/s^2/sqrt(Hz)
+IMU accelerometer noise: 0.01 m/s^2/sqrt(Hz)
+IMU accelerometer walk: 0.0001 m/s^3/sqrt(Hz)
+
+DVL beam orientation Alpha: [1.178;
+ 1.178;
+ 1.178;
+ 1.178]
+DVL beam orientation Beta: [0.78539997;
+ 0.78539997;
+ 0.78539997;
+ 0.78539997]
+Left camera to Imu Transform (Tbc): 
+[]
+
+IMU frequency: 200 Hz
+IMU gyro noise: 0.001 rad/s/sqrt(Hz)
+IMU gyro walk: 1e-05 rad/s^2/sqrt(Hz)
+IMU accelerometer noise: 0.01 m/s^2/sqrt(Hz)
+IMU accelerometer walk: 0.0001 m/s^3/sqrt(Hz)
+Optimizer.visual_lamda: 1
+Optimizer.DVL_lamda: 1
+Optimizer.DVL_lamda_debug: 1
+Optimizer.DVL_func: 1
+[31m[ERROR] [1795595446.828968627]: Tried to advertise a service that is already advertised in this node [/aqua_native/compressed/set_parameters][0m
+[33m[WARN] [1795595449.424061295, 1652274610.889699741]: non prev frame, frame timestamp: 1652274610.835490[0m
+[0m[INFO] [1795595446.781152294]:  Local Mapper Parameter Setting: 
+ IMUInitTranslation: 3
+ IMUInitRotation: 1
+[0m
+[0m[INFO] [1795595449.424507795, 1652274610.889699741]: try to initialize[0m
+[0m[INFO] [1795595449.428158962, 1652274610.889699741]: fail to initialize, Frame[0], 1652274610.835490[0m
+[0m[INFO] [1795595449.470072587, 1652274610.906144208]: try to initialize[0m
+[0m[INFO] [1795595449.470161920, 1652274610.906144208]: create new preintegration from KF with 0 bias[0m
+[0m[INFO] [1795595449.493724670, 1652274610.918294525]: initialization is done, Frame[1], 1652274610.884996[0m
+[0m[INFO] [1795595449.509172920, 1652274610.922337508]: travel distance(t R): 0 0[0m
+[0m[INFO] [1795595450.989611171, 1652274611.514376018]: create new KF[1] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595451.013660712, 1652274611.526500618]: travel distance(t R): 0.00173454 0.00124819[0m
+[0m[INFO] [1795595453.034455547, 1652274612.334344730]: create new KF[2] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595453.633703839, 1652274612.571413784]: travel distance(t R): 0.00295698 0.00272767[0m
+[0m[INFO] [1795595454.468551797, 1652274612.906261522]: create new KF[3] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595455.132566756, 1652274613.174405160]: travel distance(t R): 0.00390762 0.00469048[0m
+[0m[INFO] [1795595456.808768090, 1652274613.841447720]: create new KF[4] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595457.784890341, 1652274614.231766459]: travel distance(t R): 0.00453476 0.00985301[0m
+[0m[INFO] [1795595458.491156424, 1652274614.517388414]: create new KF[5] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595459.389176216, 1652274614.875489602]: travel distance(t R): 0.0117224 0.0658836[0m
+[0m[INFO] [1795595459.930491383, 1652274615.090991322]: create new KF[6] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595461.979590801, 1652274615.910905785]: travel distance(t R): 0.0165265 0.0951817[0m
+[0m[INFO] [1795595462.267669468, 1652274616.028699354]: create new KF[7] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595463.293742010, 1652274616.435971226]: travel distance(t R): 0.0472077 0.0982156[0m
+[0m[INFO] [1795595463.900597552, 1652274616.680799647]: create new KF[8] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595465.711619178, 1652274617.402796391]: create new KF[9] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595466.180718303, 1652274617.590970061]: travel distance(t R): 0.063044 0.127254[0m
+[0m[INFO] [1795595468.228837596, 1652274618.409928674]: create new KF[10] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595468.600869304, 1652274618.560069609]: travel distance(t R): 0.0848321 0.139731[0m
+[0m[INFO] [1795595471.318356958, 1652274619.648372487]: travel distance(t R): 0.0889592 0.159839[0m
+[0m[INFO] [1795595471.318728833, 1652274619.648372487]: DVL-IMU init[0m
+[0m[INFO] [1795595471.319398791, 1652274619.648372487]: travel distance(t R): 0.0889592 0.159839[0m
+[0m[INFO] [1795595471.982742792, 1652274619.912610958]: bias_g: 0.000300005 -0.00688687  0.00292629[0m
+[0m[INFO] [1795595471.982840708, 1652274619.912610958]: bias_a: 6.51691e-08 3.11338e-05 9.17803e-07[0m
+[0m[INFO] [1795595471.983839792, 1652274619.912610958]: avg_dvl: 0.0416918[0m
+[0m[INFO] [1795595471.983915000, 1652274619.912610958]: total_dvl:0.375226[0m
+[0m[INFO] [1795595472.035168750, 1652274619.933031274]: init motion is not enough[0m
+[0m[INFO] [1795595472.035416792, 1652274619.933031274]: reset bias[0m
+[0m[INFO] [1795595472.351717917, 1652274620.058961860]: create new KF[11] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595473.163090459, 1652274620.384345015]: travel distance(t R): 0.137135 0.179223[0m
+[0m[INFO] [1795595473.943948917, 1652274620.695810653]: create new KF[12] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595475.329170960, 1652274621.252213595]: travel distance(t R): 0.149364 0.197082[0m
+[0m[INFO] [1795595475.730023877, 1652274621.411157897]: create new KF[13] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595477.444641711, 1652274622.098598691]: travel distance(t R): 0.1

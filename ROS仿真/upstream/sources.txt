@@ -1,0 +1,6 @@
+AQUA-SLAM commit f190342d5d441fa1b6dfd654eff9b91d3414c116, from https://github.com/SenseRoboticsLab/AQUA-SLAM
+Water Linked driver archive: https://codeload.github.com/SenseRoboticsLab/dvl_a50_ros_driver/tar.gz/HEAD
+Sophus https://codeload.github.com/strasdat/Sophus/tar.gz/refs/tags/1.22.10
+fmt https://codeload.github.com/fmtlib/fmt/tar.gz/refs/tags/9.1.0
+octomap_msgs https://codeload.github.com/OctoMap/octomap_msgs/tar.gz/refs/heads/melodic-devel
+ORB vocabulary from README https://drive.google.com/file/d/1kFIh_By8wMj6AySCJ1aKjWvi7EHP7O7G/view

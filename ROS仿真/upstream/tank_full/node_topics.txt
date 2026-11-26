@@ -1,0 +1,154 @@
+--------------------------------------------------------------------------------
+Node [/aqua_native]
+Publications: 
+ * /AQUA_SLAM/camera_pose [nav_msgs/Odometry]
+ * /AQUA_SLAM/dense_map [sensor_msgs/PointCloud2]
+ * /AQUA_SLAM/dense_mapper/depth [sensor_msgs/Image]
+ * /AQUA_SLAM/dense_mapper/depth/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/dense_mapper/depth/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/dense_mapper/depth/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/dense_mapper/depth/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/dense_mapper/depth/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/dense_mapper/depth/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/dense_mapper/depth/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/dense_mapper/depth/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/dense_mapper/depth/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence [sensor_msgs/Image]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/ekf_path [nav_msgs/Path]
+ * /AQUA_SLAM/img_merge_cand [sensor_msgs/Image]
+ * /AQUA_SLAM/img_merge_cand/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/img_merge_cand/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/img_merge_cand/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/img_merge_cand/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/img_merge_cand/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/img_merge_cand/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/img_merge_cand/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/img_merge_cand/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/img_merge_cand/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/img_with_info [sensor_msgs/Image]
+ * /AQUA_SLAM/img_with_info/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/img_with_info/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/img_with_info/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/img_with_info/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/img_with_info/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/img_with_info/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/img_with_info/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/img_with_info/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/img_with_info/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/integration_cur [geometry_msgs/PoseStamped]
+ * /AQUA_SLAM/integration_path [nav_msgs/Path]
+ * /AQUA_SLAM/integration_ref [geometry_msgs/PoseStamped]
+ * /AQUA_SLAM/left/image_raw [sensor_msgs/Image]
+ * /AQUA_SLAM/left/image_raw/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/left/image_raw/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/left/image_raw/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/left/image_raw/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/left/image_raw/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/left/image_raw/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/left/image_raw/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/left/image_raw/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/left/image_raw/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/loop/cur_img [sensor_msgs/Image]
+ * /AQUA_SLAM/loop/cur_img/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/loop/cur_img/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/loop/cur_img/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/loop/cur_img/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/loop/cur_img/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/loop/cur_img/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/loop/cur_img/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/loop/cur_img/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/loop/cur_img/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/loop/map_img [sensor_msgs/Image]
+ * /AQUA_SLAM/loop/map_img/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/loop/map_img/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/loop/map_img/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/loop/map_img/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/loop/map_img/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/loop/map_img/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/loop/map_img/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/loop/map_img/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/loop/map_img/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/markers [visualization_msgs/MarkerArray]
+ * /AQUA_SLAM/octomap [octomap_msgs/Octomap]
+ * /AQUA_SLAM/orb_odom [nav_msgs/Odometry]
+ * /AQUA_SLAM/orb_path [nav_msgs/Path]
+ * /AQUA_SLAM/orb_pose [geometry_msgs/PoseStamped]
+ * /AQUA_SLAM/ref_integration_path [nav_msgs/Path]
+ * /AQUA_SLAM/right/image_raw [sensor_msgs/Image]
+ * /AQUA_SLAM/right/image_raw/compressed [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/right/image_raw/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/right/image_raw/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/right/image_raw/compressedDepth [sensor_msgs/CompressedImage]
+ * /AQUA_SLAM/right/image_raw/compressedDepth/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/right/image_raw/compressedDepth/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/right/image_raw/theora [theora_image_transport/Packet]
+ * /AQUA_SLAM/right/image_raw/theora/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /AQUA_SLAM/right/image_raw/theora/parameter_updates [dynamic_reconfigure/Config]
+ * /AQUA_SLAM/sparse_map [sensor_msgs/PointCloud2]
+ * /aqua_native/compressed/parameter_descriptions [dynamic_reconfigure/ConfigDescription]
+ * /aqua_native/compressed/parameter_updates [dynamic_reconfigure/Config]
+ * /rosout [rosgraph_msgs/Log]
+ * /tf [tf2_msgs/TFMessage]
+
+Subscriptions: 
+ * /camera/left/image_dehazed/compressed [sensor_msgs/CompressedImage]
+ * /camera/right/image_dehazed/compressed [sensor_msgs/CompressedImage]
+ * /clock [rosgraph_msgs/Clock]
+ * /dvl/data [waterlinked_a50_ros_driver/DVL]
+ * /imu/data [sensor_msgs/Imu]
+
+Services: 
+ * /AQUA_SLAM/calibrate
+ * /AQUA_SLAM/dense_mapper/depth/compressed/set_parameters
+ * /AQUA_SLAM/dense_mapper/depth/compressedDepth/set_parameters
+ * /AQUA_SLAM/dense_mapper/depth/theora/set_parameters
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressed/set_parameters
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/compressedDepth/set_parameters
+ * /AQUA_SLAM/dense_mapper/depth_cpnfidence/theora/set_parameters
+ * /AQUA_SLAM/fullBA
+ * /AQUA_SLAM/img_merge_cand/compressed/set_parameters
+ * /AQUA_SLAM/img_merge_cand/compressedDepth/set_parameters
+ * /AQUA_SLAM/img_merge_cand/theora/set_parameters
+ * /AQUA_SLAM/img_with_info/compressed/set_parameters
+ * /AQUA_SLAM/img_with_info/compressedDepth/set_parameters
+ * /AQUA_SLAM/img_with_info/theora/set_parameters
+ * /AQUA_SLAM/left/image_raw/compressed/set_parameters
+ * /AQUA_SLAM/left/image_raw/compressedDepth/set_parameters
+ * /AQUA_SLAM/left/image_raw/theora/set_parameters
+ * /AQUA_SLAM/load_map
+ * /AQUA_SLAM/loop/cur_img/compressed/set_parameters
+ * /AQUA_SLAM/loop/cur_img/compressedDepth/set_parameters
+ * /AQUA_SLAM/loop/cur_img/theora/set_parameters
+ * /AQUA_SLAM/loop/map_img/compressed/set_parameters
+ * /AQUA_SLAM/loop/map_img/compressedDepth/set_parameters
+ * /AQUA_SLAM/loop/map_img/theora/set_parameters
+ * /AQUA_SLAM/right/image_raw/compressed/set_parameters
+ * /AQUA_SLAM/right/image_raw/compressedDepth/set_parameters
+ * /AQUA_SLAM/right/image_raw/theora/set_parameters
+ * /AQUA_SLAM/save
+ * /aqua_native/compressed/set_parameters
+ * /aqua_native/get_loggers
+ * /aqua_native/set_logger_level
+
+
+contacting node http://localhost:39061/ ...
+Pid: 3878
+Connections:
+ * topic: /rosout
+    * to: /rosout
+    * direction: outbound (43579 - 127.0.0.1:58356) [21]
+    * transport: TCPROS
+ * topic: /AQUA_SLAM/camera_pose
+    * to: /aqua_pose_collector_3876_1795595677752
+    * direction: outbound (43579 - 127.0.0.1:47600) [19]
+    * transport: TCPROS
+

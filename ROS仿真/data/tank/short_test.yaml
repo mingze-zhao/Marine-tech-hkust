@@ -1,0 +1,25 @@
+#Camera Intrinsics
+Camera.fx: 655.0
+Camera.fy: 655.0
+Camera.cx: 306.0
+Camera.cy: 256.0
+# stereo baseline times fx
+Camera.bf: 78.89165891925023
+# Sensor Extrinsic between IMU and Camera
+T_imu_camera: !!opencv-matrix
+  rows: 4
+  cols: 4
+  dt: f
+  data: [ -0.0165,   -0.0175,   -0.9997,   -0.211687435,
+          -0.0106,    0.9998,   -0.0173,    -0.097259169,
+          0.9998,    0.0103,   -0.0167,    -0.056238089,
+          0,  0,   0,    1 ]
+# Sensor Extrinsic between DVL and Camera    
+T_dvl_camera: !!opencv-matrix
+  rows: 4
+  cols: 4
+  dt: f
+  data: [ -0.0030,    0.0292,    0.9996,   0.132344740,
+          0.9995,    0.0328,    0.0021,    0.032085643,
+          -0.0327,    0.9990,   -0.0293,    -0.240100175,
+          0,  0,   0,    1 ]

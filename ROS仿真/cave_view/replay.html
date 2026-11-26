@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Veliko Okence · 水下探洞定位实验</title>
+<style>
+*{box-sizing:border-box}body{background:#101b21;color:#ecf1ed;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}main{max-width:1360px;padding:28px 4.5vw;margin:auto}
+h1{font-weight:680;font-size:clamp(25px,3vw,42px);line-height:1.2;margin:0}h2{font-size:18px;margin:0}header,.line{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+header{justify-content:space-between}select,button{font:inherit;border:1px solid #42616b;border-radius:6px;padding:6px 10px;background:#192d36;color:#eef1f1}
+.columns{display:grid;grid-template-columns:1.65fr 1fr;gap:18px;margin:20px 0 5px}.panel{background:#172830;border-radius:9px;padding:16px}
+canvas{display:block;width:100%;height:365px;touch-action:none;cursor:grab}img{display:block;width:100%;border-radius:5px;aspect-ratio:16/9;object-fit:contain;background:#101d22}
+.small,small,footer{color:#abc0c5;font-size:13px}.legend{display:flex;gap:14px;flex-wrap:wrap}.legend span:before{content:'';display:inline-block;width:15px;height:3px;margin:0 5px 4px 0;background:var(--c)}
+.metric{font-size:clamp(18px,2.2vw,27px);color:#b2e9d6}input{flex:1;min-width:150px;accent-color:#72d8af}a{color:#8cd8ce}.strip{margin:14px 0 8px}.timeline{height:80px;cursor:default}footer{margin:18px 0}.call{font-weight:600;color:#ffc388}
+@media(max-width:800px){.columns{grid-template-columns:1fr}canvas{height:280px}main{padding:18px 4vw}}
+
+[hidden]{display:none!important}
+body{background:#0c1519;color:#f4f2e8}
+main{max-width:1400px;padding:24px clamp(16px,4vw,60px) 35px}
+header{border-bottom:1px solid #354747;padding-bottom:16px}
+header h1{font-size:clamp(20px,2.3vw,32px);letter-spacing:-.04em}
+.view-nav,.shots{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.view-nav button,.shots button{font-size:14px;min-height:40px;border-color:transparent;background:none;color:#b7c7c8;cursor:pointer}
+.view-nav button[aria-pressed="true"],.shots button[aria-pressed="true"]{background:#2d4040;color:#fff}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #9adcc8;outline-offset:3px}
+.scene-figure{margin:18px 0 0;border:1px solid #354646;border-radius:12px;overflow:hidden;background:#142227}
+.scene-controls,.scene-caption{padding:12px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.scene-controls h2{font-size:17px}
+.shot{--split:50%;position:relative;background:#080f12;aspect-ratio:16/8.6;overflow:hidden}
+.shot img{position:absolute;display:block;inset:0;height:100%;width:100%;border:0;border-radius:0;object-fit:contain;background:transparent}
+.shot.comparing{aspect-ratio:16/9}.shot.comparing #after{clip-path:inset(0 0 0 var(--split))}
+.shot.comparing:after{content:'';position:absolute;left:var(--split);inset-block:0;width:1px;background:white;pointer-events:none}
+.tag{position:absolute;bottom:12px;padding:4px 9px;border-radius:3px;background:#101b20e6;color:white;font-size:12px;user-select:none}.tag.left{left:15px}.tag.right{right:15px}
+.scene-caption{font-size:14px;color:#cfdddd}.scene-caption p{margin:0}
+#splitBox{display:flex;gap:10px;align-items:center;min-width:min(280px,100%);font-size:13px}
+#split{accent-color:#a0dfcc;cursor:ew-resize}
+#labTop{padding-top:18px;justify-content:space-between}.frame-wrap{margin-top:12px;position:relative;aspect-ratio:16/9;background:#101d22;border-radius:5px}.frame-wrap img{height:100%}.empty{position:absolute;inset:0;display:grid;place-items:center;color:#b8c9ca}
+@media(min-width:980px){.shot{max-height:69vh}.shot.comparing{max-height:none}}
+@media(max-width:680px){header{gap:8px}.scene-figure{margin-top:10px}.scene-controls,.scene-caption{padding:9px 12px;gap:4px}.shots{gap:0}.shots button{padding:6px}.shot{aspect-ratio:16/10}.scene-caption{display:grid}.view-nav button{padding:5px 10px}#labTop{gap:6px}}
+</style><main><header><h1>Veliko Okence 水下探洞</h1>
+<nav class="view-nav" aria-label="查看内容"><button id="sceneTab" aria-pressed="true">洞穴场景</button><button id="labTab" aria-pressed="false">洞穴轨迹</button><a href="faults.html">两场景故障回放</a></nav></header>
+<section id="scene"><figure class="scene-figure"><div class="scene-controls"><h2 id="shotTitle">BlueROV2 洞内跟拍</h2>
+<div class="shots" aria-label="切换画面"><button data-shot="hero" aria-pressed="true">跟拍</button><button data-shot="left" aria-pressed="false">机载左目</button><button data-shot="compare" aria-pressed="false">同机位对照</button></div></div>
+<div class="shot" id="shot"><img id="before" hidden alt="相同机位的 Gazebo 原始左目"><img id="after" alt="洞道内的 Blender 场景渲染">
+<span class="tag left" id="originalTag" hidden>原始 Gazebo</span><span class="tag right" id="newTag">Blender 渲染</span></div>
+<figcaption class="scene-caption"><p id="shotCaption"></p><label id="splitBox" hidden>对比分界 <input id="split" type="range" min="0" max="100" value="50" aria-label="Gazebo 和 Blender 画面的分界线"></label></figcaption></figure>
+<p class="small">路线取自潜水员测站。洞壁、灯光与水体为模拟，定位误差来自原始 ROS 传感器记录。</p></section>
+<section id="lab" hidden><div class="line" id="labTop"><h2>定位实验</h2><label>传感器工况 <select id="case"></select></label></div>
+<div class="columns"><section class="panel"><div class="line"><h2>机器人走到了哪里</h2><select id="angle" aria-label="轨迹视角"><option value="3d">三维 · 拖动旋转</option><option value="xy">俯视 XY</option><option value="xz">侧视 XZ</option></select><label class="small"><input type="checkbox" id="walls" style="min-width:0" checked> 仿真洞壁</label><label class="small"><input type="checkbox" style="min-width:0" id="near"> 聚焦洞道</label></div>
+<canvas id="map" aria-label="测站、Gazebo 真值与估计轨迹"></canvas><div class="legend small"><span style="--c:#91a8b5">实地测站导线</span><span style="--c:#f3f4df">Gazebo 真值</span><span style="--c:#bfa1eb">正常输入估计</span><span style="--c:#5bdfb1">当前工况 · 保留有效声束</span><span style="--c:#efaa64">不足三束丢弃</span></div></section>
+<section class="panel"><div class="line"><h2>任务现场</h2><select id="eye"><option value="left">机载左目</option><option value="observer">外部跟随相机</option></select></div><div class="frame-wrap"><img id="frame" alt="选定工况的相机预览"><span id="noFrame" class="empty" hidden></span></div><small id="frameLabel"></small><p class="small" id="condition"></p><div class="metric" id="distance"></div></section></div>
+<div class="line strip"><button id="play">播放</button><label id="clock"></label><input id="time" type="range" step=".1" min="0" aria-label="仿真时间"><b class="call" id="phase"></b></div>
+<section class="panel"><h2>估计位置距仿真真值多远</h2><canvas id="errors" class="timeline" aria-label="三维位置误差随时间变化"></canvas><small id="summary"></small></section>
+<details class="panel strip"><summary>对照真实洞潜记录 · 西班牙 Cala Viuda</summary><p class="small">这次现场任务记录了约 32 分 35 秒。航迹来自仪器融合里程计，只在部分重访位置有独立核查。右图是一次两束有效事件附近的下视相机原片，洞底可见标志锥。</p><div class="columns"><img id="fieldPlot" style="aspect-ratio:auto" alt="西班牙实测洞穴航迹与声束数据"><img id="fieldImage" style="aspect-ratio:auto" alt="下视相机实际拍到的洞底标志锥"></div><a href="https://cirs.udg.edu/caves-dataset/">赫罗纳大学原始记录与说明</a></details>
+</section><footer id="labFooter" hidden>灰色导线连接洞潜测站。机器人在仿真中的实际位置由 Gazebo 记录。岩壁和能见度为仿真设定。图中空档表示该估计器停更。<a href="https://github.com/anzeabram/SiCS/blob/c10f383c22c0c78f0d03c950ec2ca0f51b074ddb/playground/data/veliko-okence/2022/main-line/main-line.th">洞潜测量来源</a></footer></main>
+<script>__CUTAWAY_JS__</script>
+<script>
+const data=__REPLAY_DATA__, $=id=>document.getElementById(id);
+const labels={nominal:'全传感器正常',camera_degraded:'双目图像退化',camera_off:'双目完全中断',imu_white_noise:'IMU 白噪声',imu_bias:'IMU 零偏',imu_off:'IMU 完全中断',dvl_radial_noise:'DVL 径向噪声',dvl_off:'DVL 完全中断',camera_and_dvl_off:'相机与 DVL 同时中断',dvl_off_and_imu_bias:'DVL 中断 + IMU 零偏',clear_fore_aft:'前后两束 · 原图',clear_port_starboard:'左右两束 · 原图',degraded_fore_aft:'前后两束 · 图像退化',degraded_port_starboard:'左右两束 · 图像退化'};
+const colors={healthy:'#bfa1eb',truth:'#f3f4df',partial:'#5bdfb1',discard:'#efaa64'};let yaw=-.52,pitch=.52,play=false,drag=null,xt=0, s=65, tc=data.paths.truth.Gazebo;const maxT=tc.at(-1)[0];$('time').max=maxT;
+for(const key of ['fieldPlot','fieldImage'])$(key).src='data:image/png;base64,'+data[key];
+for(const id of Object.keys(labels))if(data.paths[id])$('case').add(new Option(labels[id],id));$('case').value='dvl_off';
+function ctx(id){const el=$(id),r=devicePixelRatio||1,w=el.clientWidth,h=el.clientHeight;el.width=Math.round(w*r);el.height=Math.round(h*r);const c=el.getContext('2d');c.scale(r,r);return {c,w,h}}
+function idx(arr,t){let a=0,b=arr.length;while(a<b){let m=(a+b)>>1;if(arr[m][0]<=t)a=m+1;else b=m}return a-1}
+function pose(arr,t){const k=idx(arr,t);if(k<0)return null;const p=arr[k],q=arr[k+1];if(q&&q[0]-p[0]<.5){const a=(t-p[0])/(q[0]-p[0]);return [t,...p.slice(1).map((v,i)=>v+(q[i+1]-v)*a)]}return t-p[0]<.025?p:null}
+function plot(){
+const condition=$('case').value, paths=data.paths[condition], mode=$('angle').value;
+const {c,w,h}=ctx('map');
+function proj(p){let [t,x,y,z]=p;if(mode==='xy')return [x,-y];if(mode==='xz')return [x,-z];let a=x*Math.cos(yaw)+y*Math.sin(yaw),b=-x*Math.sin(yaw)+y*Math.cos(yaw);return [a,-b*Math.sin(pitch)-z*Math.cos(pitch)]}
+const lines={truth:tc,healthy:data.paths.nominal.partial,discard:paths.discard,partial:paths.partial},stations=data.stations;
+const scope=$('near').checked?[...tc,...stations]:[...tc,...paths.partial,...paths.discard,...stations];if(mode==='3d'&&$('walls').checked)scope.push(...data.cutaway.bounds);const all=scope.map(proj);let xs=all.map(p=>p[0]),ys=all.map(p=>p[1]);let lx=Math.min(...xs),hx=Math.max(...xs),ly=Math.min(...ys),hy=Math.max(...ys);const scale=Math.min((w-48)/Math.max(1,hx-lx),(h-52)/Math.max(1,hy-ly));
+function pix(p){const [x,y]=proj(p);return [w/2+scale*(x-(lx+hx)/2),h/2+scale*(y-(ly+hy)/2)]}
+function path(arr,col,lim,width,dashes,split){c.beginPath();c.lineWidth=width;c.strokeStyle=col;c.setLineDash(dashes);let prev=null;for(const p of arr){if(p[0]>lim)break;let a=pix(p);if(!prev||(split&&p[0]-prev[0]>.6))c.moveTo(...a);else c.lineTo(...a);prev=p}c.stroke();c.setLineDash([])}
+if($('walls').checked&&mode==='3d'){drawCaveCutaway(c,data.cutaway,{yaw,pitch,scale,project:pix,width:w,height:h})}
+else if($('walls').checked){const rings=data.rings.map(r=>r.map(q=>[0,...q]));for(const ring of rings){path([...ring,ring[0]],'#3c5960',Infinity,.9,[],false)}for(let i=0;i<rings[0].length;i+=2){path(rings.map(r=>r[i]),'#304951',Infinity,.8,[],false)}}
+path(stations,'#7995a4',Infinity,1,[3,3],false);c.font='11px system-ui';c.fillStyle='#b6cbd0';stations.forEach((p,i)=>{let [x,y]=pix(p);c.fillRect(x-2,y-2,4,4);c.fillText('S'+i,x+5,y-4)});
+for(const k of ['truth','healthy','discard','partial']){path(lines[k],colors[k],s,k==='truth'?4:2,k==='discard'?[6,4]:[],true);let p=pose(lines[k],s);if(p){c.beginPath();c.fillStyle=colors[k];c.arc(...pix(p),k==='truth'?4:3,0,7);c.fill()}}
+c.fillStyle='#c7d6d7';c.font='11px system-ui';const base=10**Math.floor(Math.log10(65/scale));const bar=[1,2,5,10].map(v=>v*base).filter(v=>v*scale<=92).at(-1)||base;c.fillRect(12,h-12,bar*scale,2);c.fillText(bar+' m · 世界坐标',12,h-17);
+let gt=pose(tc,s),est=pose(paths.partial,s),err=(a,b)=>Math.hypot(...a.slice(1).map((v,i)=>v-b[i+1]));
+$('distance').textContent=gt&&est?'此刻位置误差 '+err(est,gt).toFixed(2)+' m':'此刻无可配对位姿';
+const {c:e,w:ew,h:eh}=ctx('errors'),x=t=>35+t/maxT*(ew-48);e.fillStyle='#304347';e.fillRect(x(45),3,x(85)-x(45),eh-22);
+let series={};for(const k of ['healthy','partial','discard'])series[k]=lines[k].map(p=>{const g=pose(tc,p[0]);return g?[p[0],err(g,p)]:null}).filter(Boolean);
+let top=Math.max(1,...Object.values(series).flat().map(p=>p[1]));let y=v=>eh-20-v/top*(eh-29);e.font='11px system-ui';e.fillStyle='#bcd0d1';e.fillText(top.toFixed(1)+' m',0,12);
+for(const k of ['healthy','discard','partial']){e.strokeStyle=colors[k];e.lineWidth=1.7;e.setLineDash(k==='discard'?[6,3]:[]);e.beginPath();let last=null;for(const [t,v] of series[k]){if(last===null||t-last>.6)e.moveTo(x(t),y(v));else e.lineTo(x(t),y(v));last=t}e.stroke()}e.setLineDash([]);e.strokeStyle='#eee';e.beginPath();e.moveTo(x(s),0);e.lineTo(x(s),eh-17);e.stroke();[0,45,85,Math.floor(maxT)].forEach(t=>e.fillText(t+' s',x(t)-10,eh-4));
+showSensorFrame(condition);
+const stats=data.stats[condition];$('summary').textContent='45–85 秒窗口 · 保留声束方法 · 位姿覆盖 '+(100*stats.output_coverage).toFixed(0)+'% · 位置 RMSE '+(stats.position_rmse_m==null?'无可评分输出':stats.position_rmse_m.toFixed(2)+' m')+' · 最长断档 '+stats.longest_output_outage_s.toFixed(1)+' s';
+$('clock').textContent=s.toFixed(1)+' s';$('time').value=s;$('phase').textContent=(s>=45&&s<85)?(condition==='nominal'?'参考窗口':'故障窗口'):'';$('condition').textContent='当前选择 · '+labels[condition]+'。';
+}
+$('time').oninput=e=>{s=+e.target.value;play=false;$('play').textContent='播放';plot()};for(const k of ['case','eye','angle','walls','near'])$(k).onchange=plot;
+$('map').onpointerdown=e=>{drag=[e.clientX,e.clientY];$('map').setPointerCapture(e.pointerId)};$('map').onpointermove=e=>{if(drag&&$('angle').value==='3d'){yaw+=(e.clientX-drag[0])*.01;pitch=Math.max(-1.4,Math.min(1.4,pitch+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY];plot()}};$('map').onpointerup=$('map').onpointercancel=()=>drag=null;
+$('play').onclick=()=>{play=!play;if(s>=maxT)s=0;xt=performance.now();$('play').textContent=play?'暂停':'播放'};
+setInterval(()=>{if(play){const now=performance.now();s=Math.min(maxT,s+(now-xt)/1000*2);xt=now;if(s>=maxT){play=false;$('play').textContent='播放'}plot()}},100);
+function showSensorFrame(condition){
+  const camera=$('eye').value, fault=s>=45 && s<85;
+  const optical=fault && camera==='left' && ['camera_degraded','degraded_fore_aft','degraded_port_starboard'].includes(condition);
+  const lost=fault && camera==='left' && ['camera_off','camera_and_dvl_off'].includes(condition);
+  const stream=optical?'left_degraded':camera, frames=data.frames[stream];
+  const frame=lost?null:optical?frames.find(f=>Math.floor(f[0])===Math.floor(s)):
+      frames.reduce((a,b)=>Math.abs(a[0]-s)<Math.abs(b[0]-s)?a:b);
+  const output=$('frame'),empty=$('noFrame');
+  output.hidden=!frame;empty.hidden=!!frame;
+  if(!frame){empty.textContent=lost?'双目输入中断':'本秒无配对图像';$('frameLabel').textContent='机载左目 · '+Math.floor(s)+' s';return}
+  const key=stream+frame[0];if(output.dataset.key!==key){output.src='data:image/jpeg;base64,'+frame[1];output.dataset.key=key}
+  const kind=optical?'左目 · 估计器退化输入':camera==='observer'?'Gazebo · 外部观察':'Gazebo · 原始左目';
+  $('frameLabel').textContent=kind+' · 采样 '+frame[0].toFixed(1)+' s';
+}
+const shots=data.scenes;
+function renderShot(mode){
+  document.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.shot===mode)));
+  const compare=mode==='compare', info=shots[mode==='hero'?'hero':'left'];
+  $('before').hidden=$('originalTag').hidden=$('splitBox').hidden=!compare;
+  $('shot').classList.toggle('comparing',compare);
+  $('after').src=info.src;$('before').src=shots.original.src;
+  $('shotTitle').textContent=mode==='hero'?'BlueROV2 洞内跟拍':compare?'机载左目 · 同机位对照':'机载左目 · 洞道前方';
+  $('shotCaption').textContent=info.caption;
+}
+const shotHashes={hero:'#scene',left:'#onboard',compare:'#compare'};
+document.querySelectorAll('[data-shot]').forEach(b=>b.onclick=()=>{location.hash=shotHashes[b.dataset.shot]});
+$('split').oninput=()=>{$('shot').style.setProperty('--split',$('split').value+'%')};
+function setSection(){
+  const lab=location.hash==='#experiment';
+  $('scene').hidden=lab;$('lab').hidden=$('labFooter').hidden=!lab;
+  $('sceneTab').setAttribute('aria-pressed',String(!lab));$('labTab').setAttribute('aria-pressed',String(lab));
+  if(lab){plot()}else{
+    play=false;$('play').textContent='播放';
+    renderShot(location.hash==='#compare'?'compare':location.hash==='#onboard'?'left':'hero');
+  }
+}
+$('sceneTab').onclick=()=>{location.hash='scene'};$('labTab').onclick=()=>{location.hash='experiment'};
+window.addEventListener('hashchange',setSection);
+window.addEventListener('resize',()=>{if(!$('lab').hidden)plot()});setSection();
+</script></html>

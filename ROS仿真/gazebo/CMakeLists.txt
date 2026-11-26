@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.10)
+project(isdn_survey_sim)
+find_package(catkin REQUIRED COMPONENTS roscpp geometry_msgs nav_msgs sensor_msgs std_msgs)
+find_package(gazebo REQUIRED)
+add_library(survey_sensors SHARED survey.cc)
+target_compile_features(survey_sensors PRIVATE cxx_std_17)
+target_include_directories(survey_sensors PRIVATE ${catkin_INCLUDE_DIRS} ${GAZEBO_INCLUDE_DIRS})
+target_link_libraries(survey_sensors ${catkin_LIBRARIES} ${GAZEBO_LIBRARIES})

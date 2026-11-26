@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Herkules · ROS 水下定位</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#102028;color:#edf4ee;font:16px -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1250px;margin:auto;padding:32px 4vw}header,.bar{display:flex;align-items:center;gap:18px;flex-wrap:wrap}h1{font-size:34px;margin:0}header b{color:#73d6bd;margin-left:auto}small{color:#aac1c5}section{margin:25px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure{margin:0}figcaption{margin-bottom:8px;color:#bdced0}.feed,canvas{width:100%;aspect-ratio:16/9;display:block;background:#19323c;object-fit:contain;border-radius:5px}canvas{height:245px;aspect-ratio:auto}input{flex:1;min-width:160px}button{background:#203e48;color:#eef6f4;border:1px solid #54717a;border-radius:5px;padding:7px 14px;cursor:pointer}.k{color:#72d6bf}.o{color:#efb36f}.bar{line-height:1.8}#diag{font:14px ui-monospace,monospace;color:#c1cdce}@media(max-width:780px){.grid{grid-template-columns:1fr}main{padding:20px}}</style>
+<main><header><h1>Herkules 水下定位</h1><b id="time">等待 ROS 时钟</b></header><p><a style="color:#88ddc9" href="/model">旋转查看实地采集的 Cannon 沉船模型 ↗</a></p><section class="grid"><figure><figcaption><label>机载双目 <select id="eye"><option value="left">左目</option><option value="right">右目</option></select></label></figcaption><img class="feed" id="left" alt="等待相机"></figure><figure><figcaption><label>观察视角 <select id="angle"><option value="observer">跟随机器人</option><option value="site">沉船全景</option></select></label></figcaption><img class="feed" id="observer" alt="等待观察相机"></figure></section>
+<div class="bar"><button id="live">实时</button><button id="play">回看</button><input type="range" id="seek" min="0" max="0" value="0" aria-label="任务时间"><small id="mode"></small><small id="phase"></small></div>
+<section><div class="bar"><strong>航迹俯视图</strong><span>Gazebo 真值</span><span class="k">保留部分声束</span><span class="o">不足三束丢弃</span><small id="scale"></small></div><canvas id="plot"></canvas></section>
+<div id="diag"></div><p id="rays"></p><p id="vision"></p></main>
+<script>
+let state,idx=-1,playing=false, tick=0;const $=s=>document.getElementById(s);const requested=new URLSearchParams(location.search).get('t');let pending=requested===null?null:Number(requested);
+function draw(limit){const cv=$('plot'),r=devicePixelRatio,w=cv.clientWidth,h=cv.clientHeight;cv.width=w*r;cv.height=h*r;const c=cv.getContext('2d');c.scale(r,r);
+const clips={};for(const k of ['truth','partial','discard'])clips[k]=((idx>=0?state.record_paths:state.paths)[k]||[]).filter(p=>p[0]<=limit);
+const points=Object.values(clips).flat();if(!points.length)return;
+const xs=points.map(a=>a[1]),ys=points.map(a=>a[2]);const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+const step=Math.min((w-52)/Math.max(3,x1-x0),(h-46)/Math.max(3,y1-y0));const xy=p=>[w/2+(p[1]-(x0+x1)/2)*step,h/2-(p[2]-(y0+y1)/2)*step];
+for(const [key,col] of [['truth','#fafcf5'],['discard','#efb36f'],['partial','#72d6bf']]){const pts=clips[key];if(!pts.length)continue;c.strokeStyle=c.fillStyle=col;c.lineWidth=key==='truth'?3:2;c.setLineDash(key==='truth'?[5,3]:[]);c.beginPath();pts.forEach((p,j)=>{const [x,y]=xy(p);if(j)c.lineTo(x,y);else c.moveTo(x,y)});c.stroke();const [x,y]=xy(pts.at(-1));c.beginPath();c.arc(x,y,4,0,7);c.fill()}
+$('scale').textContent='等比例 XY · '+(w/step).toFixed(1)+' m 视宽'}
+async function refresh(){try{state=await(await fetch('/state')).json();const rt=state.record_times;$('seek').max=Math.max(0,rt.length-1);
+if(pending!==null&&rt.length&&rt.at(-1)>=pending){idx=rt.reduce((b,t,i)=>Math.abs(t-pending)<Math.abs(rt[b]-pending)?i:b,0);pending=null;}
+if(playing&&idx<rt.length-1)idx++;else if(playing)playing=false;
+const historical=idx>=0;const t=historical?rt[idx]:state.time;$('time').textContent='仿真时钟 '+(t||0).toFixed(1)+' s';$('mode').textContent=historical?'回放':'实时';
+$('seek').value=historical?idx:rt.length-1;
+for(const [img,key] of [['left',$('eye').value],['observer',$('angle').value]]){if(state.counts[key])$(img).src=historical?'/capture/'+idx+'/'+key:'/'+key+'.jpg?t='+ ++tick;}
+let dc=state;if(historical)dc=await(await fetch('/capture/'+idx+'/meta')).json();
+$('phase').textContent=(t>=45&&t<85)?'故障注入窗口 · 45–85 s':(t>125?'航行结束 · 可回看任务':'');
+$('diag').textContent='有效声束 '+dc.beams.filter(b=>b.valid).length+'/4　 双目帧 '+(dc.counts.left||0)+' / '+(dc.counts.right||0)+'　 IMU '+(dc.counts.imu||0)+'　 DVL '+(dc.counts.beams||0)+'　 课程位姿 '+(dc.counts.partial||0)+'　 原版位姿 '+(dc.counts.upstream||0);
+$('rays').textContent=dc.beams.map((b,i)=>['前','后','左','右'][i]+'束 '+(b.valid?(b.range+' m · '+b.speed+' m/s'):'失锁')).join('　');
+const v=(dc.evidence||{}).latest_stereo||{}, n=(dc.evidence||{}).counters||{};$('vision').textContent='视觉跟踪　'+(v.reason||'等待双目')+'　内点 '+(v.inliers||0)+'　累计接受 '+(n.accepted_vo||0)+' 次';
+draw(t)}catch(e){$('time').textContent='正在连接 ROS'}finally{setTimeout(refresh,550)}}
+$('live').onclick=()=>{idx=-1;playing=false};$('play').onclick=()=>{if(idx<0||idx>=state.record_times.length-1)idx=0;playing=!playing};$('seek').oninput=e=>{playing=false;idx=+e.target.value};refresh();
+</script></html>

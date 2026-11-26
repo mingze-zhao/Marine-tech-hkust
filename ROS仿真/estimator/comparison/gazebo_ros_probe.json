@@ -1,0 +1,29 @@
+{
+  "odometry_publish_counts": {
+    "discard": 447,
+    "partial": 447
+  },
+  "sensor_counters": {
+    "imu": 446,
+    "stereo": 62,
+    "accepted_vo": 61,
+    "full_fixes": 90,
+    "partial_fixes": 0,
+    "late": 0,
+    "unpaired": 0,
+    "recent_stereo": {
+      "t": 8.865,
+      "accepted": true,
+      "depth_tracks": 316,
+      "inliers": 307,
+      "baseline_m": 0.16,
+      "reason": "ok",
+      "lens_velocity_m_s": [
+        0.8250212217398812,
+        -1.0113160434930337,
+        0.04029954454755668
+      ]
+    }
+  },
+  "source": "ROS graph replay of nominal Gazebo bag at recorded rate; input clip begins at t=0"
+}

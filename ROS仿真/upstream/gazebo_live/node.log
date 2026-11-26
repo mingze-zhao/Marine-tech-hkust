@@ -1,0 +1,890 @@
+Input sensor was set to: Stereo-DVL
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Creation of new map with id: 0
+P1: 200
+P2: 400
+correlation_window_size: 15
+disp12MaxDiff: 0
+disparity_range: 64
+min_disparity: 0
+prefilter_cap: 31
+prefilter_size: 9
+speckle_range: 1
+speckle_size: 1000
+texture_threshold: 1000
+uniqueness_ratio: 30
+Seq. Name: 
+
+Camera Parameters: 
+set image scale: 1
+- Camera: Pinhole
+- fx: 320
+- fy: 320
+- cx: 319.5
+- cy: 179.5
+- k1: 0
+- k2: 0
+- p1: 0
+- p2: 0
+- fps: 8
+- color order: BGR (ignored if grayscale)
+
+Depth Threshold (Close/Far Points): 5.6
+
+ORB Extractor Parameters: 
+- Number of Features: 1000
+- Scale Levels: 8
+- Scale Factor: 1.2
+- Initial Fast Threshold: 15
+- Minimum Fast Threshold: 3
+
+DVL beam orientation Alpha: [-1.0471976;
+ -1.0471976;
+ -1.0471976;
+ -1.0471976]
+DVL beam orientation Beta: [3.1415927;
+ 0;
+ -1.5707964;
+ -1.5707964]
+Left camera to Imu Transform (Tbc): 
+[]
+
+IMU frequency: 50 Hz
+IMU gyro noise: 0.001 rad/s/sqrt(Hz)
+IMU gyro walk: 1e-05 rad/s^2/sqrt(Hz)
+IMU accelerometer noise: 0.01 m/s^2/sqrt(Hz)
+IMU accelerometer walk: 0.0001 m/s^3/sqrt(Hz)
+
+DVL beam orientation Alpha: [-1.0471976;
+ -1.0471976;
+ -1.0471976;
+ -1.0471976]
+DVL beam orientation Beta: [3.1415927;
+ 0;
+ -1.5707964;
+ -1.5707964]
+Left camera to Imu Transform (Tbc): 
+[]
+
+IMU frequency: 50 Hz
+IMU gyro noise: 0.001 rad/s/sqrt(Hz)
+IMU gyro walk: 1e-05 rad/s^2/sqrt(Hz)
+IMU accelerometer noise: 0.01 m/s^2/sqrt(Hz)
+IMU accelerometer walk: 0.0001 m/s^3/sqrt(Hz)
+Optimizer.visual_lamda: 1
+Optimizer.DVL_lamda: 1
+Optimizer.DVL_lamda_debug: 1
+Optimizer.DVL_func: 1
+[31m[ERROR] [1795595986.386854252]: Tried to advertise a service that is already advertised in this node [/aqua_native/compressed/set_parameters][0m
+[33m[WARN] [1795595989.592709962, 2.355000000]: non prev frame, frame timestamp: 1.515000[0m
+[33m[WARN] [1795595989.594989670, 2.355000000]: non prev frame, frame timestamp: 1.515000[0m
+[0m[INFO] [1795595986.279659294]:  Local Mapper Parameter Setting: 
+ IMUInitTranslation: 3
+ IMUInitRotation: 1
+[0m
+[0m[INFO] [1795595989.594339462, 2.355000000]: try to initialize[0m
+[0m[INFO] [1795595989.594540212, 2.355000000]: create new preintegration from KF with 0 bias[0m
+[0m[INFO] [1795595989.614757545, 2.375000000]: initialization is done, Frame[0], 1.515000[0m
+[0m[INFO] [1795595989.632260753, 2.390000000]: travel distance(t R): 0 0[0m
+[0m[INFO] [1795595990.473277421, 3.230000000]: create new KF[1] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595990.489247837, 3.245000000]: travel distance(t R): 7.56175e-08 4.90694e-10[0m
+[0m[INFO] [1795595992.030454213, 4.790000000]: create new KF[2] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595993.233067922, 5.980000000]: travel distance(t R): 1.11131e-07 1.7082e-09[0m
+[0m[INFO] [1795595993.744561505, 6.500000000]: create new KF[3] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595994.893386923, 7.640000000]: create new KF[4] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595995.588512840, 8.340000000]: travel distance(t R): 1.18864e-07 1.48653e-09[0m
+[0m[INFO] [1795595995.978023798, 8.720000000]: create new KF[5] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595996.008455673, 8.750000000]: travel distance(t R): 1.16381e-07 1.95185e-09[0m
+[0m[INFO] [1795595997.061883840, 9.805000000]: create new KF[6] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595997.377034841, 10.115000000]: travel distance(t R): 1.70365e-05 1.74437e-06[0m
+[0m[INFO] [1795595998.261727341, 11.010000000]: create new KF[7] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795595998.724185633, 11.470000000]: travel distance(t R): 3.37538e-05 3.46002e-06[0m
+[0m[INFO] [1795595999.751084217, 12.490000000]: create new KF[8] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596000.487312550, 13.235000000]: travel distance(t R): 5.21798e-05 5.36277e-06[0m
+[0m[INFO] [1795596000.919906634, 13.660000000]: create new KF[9] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596001.457436759, 14.200000000]: travel distance(t R): 5.39414e-05 5.53484e-06[0m
+[0m[INFO] [1795596002.343575760, 15.080000000]: create new KF[10] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596002.785168385, 15.520000000]: travel distance(t R): 5.49393e-05 5.64241e-06[0m
+[0m[INFO] [1795596003.559231177, 16.305000000]: create new KF[11] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596003.934381760, 16.680000000]: travel distance(t R): 0.0042056 0.00719712[0m
+[0m[INFO] [1795596003.934489927, 16.680000000]: DVL-IMU init[0m
+[0m[INFO] [1795596003.935027094, 16.680000000]: travel distance(t R): 0.0042056 0.00719712[0m
+[0m[INFO] [1795596004.432227261, 17.165000000]: bias_g:  0.000310478 -3.72459e-05   0.00177861[0m
+[0m[INFO] [1795596004.432316427, 17.165000000]: bias_a: -1.27232e-07  4.59217e-07 -0.000549216[0m
+[0m[INFO] [1795596004.432946136, 17.170000000]: avg_dvl: 0.583613[0m
+[0m[INFO] [1795596004.432988011, 17.170000000]: total_dvl:5.83613[0m
+[0m[INFO] [1795596004.604526719, 17.340000000]: init motion is not enough[0m
+[0m[INFO] [1795596004.604883636, 17.340000000]: reset bias[0m
+[0m[INFO] [1795596004.924274844, 17.660000000]: create new KF[12] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596005.404559594, 18.145000000]: travel distance(t R): 0.0675295 0.184444[0m
+[0m[INFO] [1795596005.583469678, 18.325000000]: create new KF[13] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596006.145491345, 18.890000000]: travel distance(t R): 0.122761 0.325047[0m
+[0m[INFO] [1795596006.226956303, 18.970000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596006.372397053, 19.115000000]: create new KF[14] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596006.994808262, 19.715000000]: travel distance(t R): 0.207292 0.486354[0m
+[0m[INFO] [1795596007.318424887, 20.030000000]: create new KF[15] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596007.901525429, 20.630000000]: travel distance(t R): 0.364611 0.674035[0m
+[0m[INFO] [1795596008.119269679, 20.850000000]: create new KF[16] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596008.909862638, 21.645000000]: travel distance(t R): 0.567236 0.840911[0m
+[0m[INFO] [1795596009.373670555, 22.060000000]: create new KF[17] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596011.766383250, 24.460000000]: travel distance(t R): 0.984427 1.07925[0m
+[0m[INFO] [1795596012.237814958, 24.915000000]: create new KF[18] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596014.043210334, 26.730000000]: travel distance(t R): 1.50734 1.27253[0m
+[0m[INFO] [1795596014.238862584, 26.935000000]: create new KF[19] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596015.242201168, 27.930000000]: travel distance(t R): 2.39204 1.42457[0m
+[0m[INFO] [1795596015.512542210, 28.205000000]: create new KF[20] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596016.239295960, 28.940000000]: travel distance(t R): 2.84109 1.47223[0m
+[0m[INFO] [1795596016.538735044, 29.240000000]: create new KF[21] bias(acc gyros):0,0,0,0,0,0[0m
+[0m[INFO] [1795596017.229947752, 29.930000000]: travel distance(t R): 3.11968 1.50324[0m
+[0m[INFO] [1795596017.230349044, 29.930000000]: try initialize IMU with sufficient motion[0m
+[0m[INFO] [1795596017.230878002, 29.930000000]: travel distance(t R): 3.11968 1.50324[0m
+[0m[INFO] [1795596018.044609544, 30.745000000]: bias_g:  0.000754257 -0.000349185    0.0226831[0m
+[0m[INFO] [1795596018.044699003, 30.745000000]: bias_a:   0.00135387 -0.000780756    -0.105893[0m
+[0m[INFO] [1795596018.044736711, 30.745000000]: avg_dvl: 0.581876[0m
+[0m[INFO] [1795596018.044764961, 30.745000000]: total_dvl:11.6375[0m
+[0m[INFO] [1795596018.045166128, 30.745000000]: init motion is enough, but error too large[0m
+[0m[INFO] [1795596018.468933670, 31.175000000]: create new KF[22] bias(acc gyros):0.00135387,-0.000780756,-0.105893,0.000754257,-0.000349185,0.0226831[0m
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+[0m[INFO] [1795596023.650857214, 36.340000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596023.754335005, 36.450000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596023.773619714, 36.465000000]: Fail to track local map![0m
+create map
+Creation of new map with id: 1
+Exits current map 
+Saved map with ID: 0
+[0m[INFO] [1795596023.790810589, 36.485000000]: set Loss Ref KF[22] 10.875000[0m
+[0m[INFO] [1795596023.791002255, 36.485000000]: Create new DVL preintegration before loss, bias: 0.00135387, -0.000780756, -0.105893[0m
+[0m[INFO] [1795596023.791121214, 36.485000000]: pKF[22] inserted[0m
+[0m[INFO] [1795596023.791158255, 36.485000000]: pKF[21] inserted[0m
+[0m[INFO] [1795596023.791178755, 36.485000000]: pKF[20] inserted[0m
+[0m[INFO] [1795596023.791201880, 36.485000000]: pKF[19] inserted[0m
+[0m[INFO] [1795596023.791225922, 36.485000000]: pKF[18] inserted[0m
+[0m[INFO] [1795596023.817266755, 36.510000000]: try to initialize[0m
+[0m[INFO] [1795596023.818630464, 36.515000000]: create new preintegration from KF with bias: 0.00135387 -0.000780756 -0.105893 0.000754257 -0.000349185 0.0226831[0m
+[0m[INFO] [1795596024.054071756, 36.745000000]: initialization is done, Frame[104], 15.215000[0m
+[0m[INFO] [1795596024.082386672, 36.775000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596048.861663045, 61.515000000]: try to initialize[0m
+[0m[INFO] [1795596048.862426628, 61.515000000]: create new preintegration from KF with bias: 0.00137349 -0.000801909 -0.108035 0.000748673 -0.000350693 0.0226837[0m
+[0m[INFO] [1795596049.259602962, 61.910000000]: initialization is done, Frame[106], 15.415000[0m
+[0m[INFO] [1795596049.517313837, 62.165000000]: create new KF[25] bias(acc gyros):0.00137349,-0.000801909,-0.108035,0.000748673,-0.000350693,0.0226837[0m
+[0m[INFO] [1795596049.653826545, 62.300000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596053.860810630, 66.510000000]: create new KF[26] bias(acc gyros):0.00135353,-0.000782653,-0.105892,0.000754268,-0.00034919,0.0226831[0m
+[0m[INFO] [1795596057.489617466, 70.130000000]: create new KF[27] bias(acc gyros):0.000599311,-0.00357579,-0.104612,0.0010081,-0.000398512,0.0226905[0m
+[0m[INFO] [1795596059.900372633, 72.520000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596062.529323385, 75.155000000]: try to initialize[0m
+[0m[INFO] [1795596062.530002051, 75.155000000]: create new preintegration from KF with bias: 0.000721312 -0.00370916 -0.107397 0.00100744 -0.000406018 0.0226881[0m
+[0m[INFO] [1795596062.895610760, 75.525000000]: initialization is done, Frame[158], 24.665000[0m
+[0m[INFO] [1795596063.022457177, 75.645000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596063.082797760, 75.705000000]: try to initialize[0m
+[0m[INFO] [1795596063.083495802, 75.705000000]: create new preintegration from KF with bias: 0.000721312 -0.00370916 -0.107397 0.00100744 -0.000406018 0.0226881[0m
+[0m[INFO] [1795596063.549073677, 76.170000000]: initialization is done, Frame[160], 25.445000[0m
+[0m[INFO] [1795596063.874730844, 76.500000000]: create new KF[30] bias(acc gyros):0.000721312,-0.00370916,-0.107397,0.00100744,-0.000406018,0.0226881[0m
+[0m[INFO] [1795596064.029234135, 76.655000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596066.723068637, 79.350000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596068.042053846, 80.665000000]: try to initialize[0m
+[0m[INFO] [1795596068.045822221, 80.670000000]: fail to initialize, Frame[179], 28.180000[0m
+[0m[INFO] [1795596068.069586096, 80.695000000]: try to initialize[0m
+[0m[INFO] [1795596068.070159554, 80.695000000]: create new preintegration from KF with bias: 0.000711347 -0.00372986 -0.107397 0.00100757 -0.000406091 0.022688[0m
+[0m[INFO] [1795596068.416668304, 81.045000000]: initialization is done, Frame[180], 28.300000[0m
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+[0m[INFO] [1795596068.503720429, 81.135000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596068.562000429, 81.185000000]: try to initialize[0m
+[0m[INFO] [1795596068.562937971, 81.190000000]: create new preintegration from KF with bias: 0.000711347 -0.00372986 -0.107397 0.00100757 -0.000406091 0.022688[0m
+[0m[INFO] [1795596068.870752013, 81.490000000]: initialization is done, Frame[182], 28.640000[0m
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+[0m[INFO] [1795596068.973469846, 81.595000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596069.025018263, 81.645000000]: try to initialize[0m
+[0m[INFO] [1795596069.025597346, 81.645000000]: create new preintegration from KF with bias: 0.000711347 -0.00372986 -0.107397 0.00100757 -0.000406091 0.022688[0m
+[0m[INFO] [1795596069.172249679, 81.795000000]: initialization is done, Frame[184], 28.800000[0m
+[0m[INFO] [1795596069.378007846, 82.000000000]: create new KF[34] bias(acc gyros):0.000711347,-0.00372986,-0.107397,0.00100757,-0.000406091,0.022688[0m
+[0m[INFO] [1795596071.988087583, 84.610000000]: create new KF[35] bias(acc gyros):0.000709011,-0.00373449,-0.107401,0.00100756,-0.000406084,0.0226878[0m
+[0m[INFO] [1795596073.420868584, 86.040000000]: create new KF[36] bias(acc gyros):0.000367689,-0.00455722,-0.108518,0.00106645,-0.000437301,0.0226917[0m
+[0m[INFO] [1795596075.724855752, 88.345000000]: create new KF[37] bias(acc gyros):0.00043451,-0.00458859,-0.109635,0.00106573,-0.000439865,0.0226769[0m
+[0m[INFO] [1795596079.023045253, 91.640000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596079.727164754, 92.345000000]: try to initialize[0m
+[0m[INFO] [1795596079.727701379, 92.345000000]: create new preintegration from KF with bias: 0.000580652 -0.00461335 -0.111959 0.00106349 -0.000437689 0.0226826[0m
+[0m[INFO] [1795596079.906373712, 92.525000000]: initialization is done, Frame[265], 38.925000[0m
+[0m[INFO] [1795596080.370470837, 92.990000000]: create new KF[39] bias(acc gyros):0.000580652,-0.00461335,-0.111959,0.00106349,-0.000437689,0.0226826[0m
+[0m[INFO] [1795596080.512448921, 93.130000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596083.966148339, 96.580000000]: create new KF[40] bias(acc gyros):0.000432269,-0.00463225,-0.109611,0.00106606,-0.000439943,0.0226767[0m
+[0m[INFO] [1795596084.840778131, 97.455000000]: create new KF[41] bias(acc gyros):0.000211076,-0.00674306,-0.107813,0.00119175,-0.000445082,0.0226833[0m
+[0m[INFO] [1795596087.972611216, 100.585000000]: create new KF[42] bias(acc gyros):0.000158688,-0.00736256,-0.108104,0.00127603,-0.000447971,0.0226832[0m
+[0m[INFO] [1795596090.940459176, 103.545000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596091.291398592, 103.895000000]: try to initialize[0m
+[0m[INFO] [1795596091.295506801, 103.900000000]: fail to initialize, Frame[338], 48.050000[0m
+[0m[INFO] [1795596091.315687092, 103.920000000]: try to initialize[0m
+[0m[INFO] [1795596091.320249842, 103.920000000]: fail to initialize, Frame[339], 48.175000[0m
+[0m[INFO] [1795596091.342670384, 103.945000000]: try to initialize[0m
+[0m[INFO] [1795596091.345858676, 103.950000000]: fail to initialize, Frame[340], 48.300000[0m
+[0m[INFO] [1795596091.366842301, 103.970000000]: try to initialize[0m
+[0m[INFO] [1795596091.370097259, 103.975000000]: fail to initialize, Frame[341], 48.425000[0m
+[0m[INFO] [1795596091.393492634, 103.995000000]: try to initialize[0m
+[0m[INFO] [1795596091.397189759, 104.000000000]: fail to initialize, Frame[342], 48.615000[0m
+[0m[INFO] [1795596091.420488342, 104.020000000]: try to initialize[0m
+[0m[INFO] [1795596091.424109842, 104.025000000]: fail to initialize, Frame[343], 48.675000[0m
+[0m[INFO] [1795596091.445200634, 104.045000000]: try to initialize[0m
+[0m[INFO] [1795596091.448444301, 104.050000000]: fail to initialize, Frame[344], 48.800000[0m
+[0m[INFO] [1795596091.469096051, 104.070000000]: try to initialize[0m
+[0m[INFO] [1795596091.472375134, 104.075000000]: fail to initialize, Frame[345], 48.925000[0m
+[0m[INFO] [1795596091.492692676, 104.095000000]: try to initialize[0m
+[0m[INFO] [1795596091.495828342, 104.095000000]: fail to initialize, Frame[346], 49.095000[0m
+[0m[INFO] [1795596091.519704592, 104.120000000]: try to initialize[0m
+[0m[INFO] [1795596091.522871801, 104.120000000]: fail to initialize, Frame[347], 49.255000[0m
+[0m[INFO] [1795596091.544174426, 104.145000000]: try to initialize[0m
+[0m[INFO] [1795596091.547688384, 104.150000000]: fail to initialize, Frame[348], 49.385000[0m
+[0m[INFO] [1795596091.570607842, 104.170000000]: try to initialize[0m
+[0m[INFO] [1795596091.573913051, 104.175000000]: fail to initialize, Frame[349], 49.445000[0m
+[0m[INFO] [1795596091.597637509, 104.200000000]: try to initialize[0m
+[0m[INFO] [1795596091.600860009, 104.200000000]: fail to initialize, Frame[350], 49.590000[0m
+[0m[INFO] [1795596091.622113551, 104.225000000]: try to initialize[0m
+[0m[INFO] [1795596091.625373051, 104.225000000]: fail to initialize, Frame[351], 49.745000[0m
+[0m[INFO] [1795596091.646167759, 104.250000000]: try to initialize[0m
+[0m[INFO] [1795596091.650111301, 104.250000000]: fail to initialize, Frame[352], 49.880000[0m
+[0m[INFO] [1795596091.673945634, 104.275000000]: try to initialize[0m
+[0m[INFO] [1795596091.677715468, 104.280000000]: fail to initialize, Frame[353], 49.950000[0m
+[0m[INFO] [1795596091.700192759, 104.305000000]: try to initialize[0m
+[0m[INFO] [1795596091.703812634, 104.305000000]: fail to initialize, Frame[354], 50.140000[0m
+[0m[INFO] [1795596091.725932968, 104.330000000]: try to initialize[0m
+[0m[INFO] [1795596091.729093343, 104.335000000]: fail to initialize, Frame[355], 50.305000[0m
+[0m[INFO] [1795596091.750142051, 104.355000000]: try to initialize[0m
+[0m[INFO] [1795596091.753182426, 104.355000000]: fail to initialize, Frame[356], 50.440000[0m
+[0m[INFO] [1795596091.773251009, 104.375000000]: try to initialize[0m
+[0m[INFO] [1795596091.776369218, 104.380000000]: fail to initialize, Frame[357], 50.575000[0m
+[0m[INFO] [1795596091.795914009, 104.400000000]: try to initialize[0m
+[0m[INFO] [1795596091.800205843, 104.405000000]: fail to initialize, Frame[358], 50.715000[0m
+[0m[INFO] [1795596091.824127134, 104.430000000]: try to initialize[0m
+[0m[INFO] [1795596091.827732676, 104.430000000]: fail to initialize, Frame[359], 50.855000[0m
+[0m[INFO] [1795596091.848819301, 104.455000000]: try to initialize[0m
+[0m[INFO] [1795596091.853200343, 104.460000000]: fail to initialize, Frame[360], 50.930000[0m
+[0m[INFO] [1795596091.874674884, 104.480000000]: try to initialize[0m
+[0m[INFO] [1795596091.878596093, 104.485000000]: fail to initialize, Frame[361], 51.070000[0m
+[0m[INFO] [1795596091.898591051, 104.505000000]: try to initialize[0m
+[0m[INFO] [1795596091.902520884, 104.505000000]: fail to initialize, Frame[362], 51.215000[0m
+[0m[INFO] [1795596091.924591259, 104.530000000]: try to initialize[0m
+[0m[INFO] [1795596091.927910884, 104.530000000]: fail to initialize, Frame[363], 51.345000[0m
+[0m[INFO] [1795596091.951448384, 104.555000000]: try to initialize[0m
+[0m[INFO] [1795596091.955279093, 104.560000000]: fail to initialize, Frame[364], 51.430000[0m
+[0m[INFO] [1795596091.979595384, 104.585000000]: try to initialize[0m
+[0m[INFO] [1795596091.983315218, 104.585000000]: fail to initialize, Frame[365], 51.565000[0m
+[0m[INFO] [1795596092.010826884, 104.615000000]: try to initialize[0m
+[0m[INFO] [1795596092.014471093, 104.620000000]: fail to initialize, Frame[366], 51.800000[0m
+[0m[INFO] [1795596092.039550384, 104.645000000]: try to initialize[0m
+[0m[INFO] [1795596092.043078093, 104.650000000]: fail to initialize, Frame[367], 52.105000[0m
+[0m[INFO] [1795596092.064530968, 104.670000000]: try to initialize[0m
+[0m[INFO] [1795596092.067987509, 104.675000000]: fail to initialize, Frame[368], 52.340000[0m
+[0m[INFO] [1795596092.088691718, 104.695000000]: try to initialize[0m
+[0m[INFO] [1795596092.091919009, 104.700000000]: fail to initialize, Frame[369], 52.525000[0m
+[0m[INFO] [1795596092.113456509, 104.720000000]: try to initialize[0m
+[0m[INFO] [1795596092.116915593, 104.725000000]: fail to initialize, Frame[370], 52.735000[0m
+[0m[INFO] [1795596092.137810843, 104.745000000]: try to initialize[0m
+[0m[INFO] [1795596092.141158259, 104.750000000]: fail to initialize, Frame[371], 52.870000[0m
+[0m[INFO] [1795596092.163748718, 104.770000000]: try to initialize[0m
+[0m[INFO] [1795596092.166849176, 104.775000000]: fail to initialize, Frame[372], 52.950000[0m
+[0m[INFO] [1795596092.189029134, 104.795000000]: try to initialize[0m
+[0m[INFO] [1795596092.192164009, 104.795000000]: fail to initialize, Frame[373], 53.115000[0m
+[0m[INFO] [1795596092.212066301, 104.815000000]: try to initialize[0m
+[0m[INFO] [1795596092.214942843, 104.820000000]: fail to initialize, Frame[374], 53.265000[0m
+[0m[INFO] [1795596092.234756718, 104.840000000]: try to initialize[0m
+[0m[INFO] [1795596092.238605759, 104.840000000]: fail to initialize, Frame[375], 53.425000[0m
+[0m[INFO] [1795596092.257888968, 104.860000000]: try to initialize[0m
+[0m[INFO] [1795596092.261101551, 104.865000000]: fail to initialize, Frame[376], 53.575000[0m
+[0m[INFO] [1795596092.280878926, 104.885000000]: try to initialize[0m
+[0m[INFO] [1795596092.284058218, 104.890000000]: fail to initialize, Frame[377], 53.725000[0m
+[0m[INFO] [1795596092.304451676, 104.910000000]: try to initialize[0m
+[0m[INFO] [1795596092.307490093, 104.910000000]: fail to initialize, Frame[378], 53.875000[0m
+[0m[INFO] [1795596092.327553135, 104.930000000]: try to initialize[0m
+[0m[INFO] [1795596092.330652426, 104.935000000]: fail to initialize, Frame[379], 53.945000[0m
+[0m[INFO] [1795596092.351029176, 104.955000000]: try to initialize[0m
+[0m[INFO] [1795596092.354925510, 104.960000000]: fail to initialize, Frame[380], 54.090000[0m
+[0m[INFO] [1795596092.375128635, 104.980000000]: try to initialize[0m
+[0m[INFO] [1795596092.378075093, 104.985000000]: fail to initialize, Frame[381], 54.230000[0m
+[0m[INFO] [1795596092.398017968, 105.005000000]: try to initialize[0m
+[0m[INFO] [1795596092.401702760, 105.005000000]: fail to initialize, Frame[382], 54.335000[0m
+[0m[INFO] [1795596092.422193760, 105.025000000]: try to initialize[0m
+[0m[INFO] [1795596092.425325260, 105.030000000]: fail to initialize, Frame[383], 54.425000[0m
+[0m[INFO] [1795596092.446127593, 105.050000000]: try to initialize[0m
+[0m[INFO] [1795596092.449147635, 105.055000000]: fail to initialize, Frame[384], 54.610000[0m
+[0m[INFO] [1795596092.468918176, 105.075000000]: try to initialize[0m
+[0m[INFO] [1795596092.471753093, 105.075000000]: fail to initialize, Frame[385], 54.680000[0m
+[0m[INFO] [1795596092.493615343, 105.100000000]: try to initialize[0m
+[0m[INFO] [1795596092.498181260, 105.100000000]: fail to initialize, Frame[386], 54.800000[0m
+[0m[INFO] [1795596092.521638093, 105.125000000]: try to initialize[0m
+[0m[INFO] [1795596092.524703843, 105.130000000]: fail to initialize, Frame[387], 54.925000[0m
+[0m[INFO] [1795596092.548223176, 105.150000000]: try to initialize[0m
+[0m[INFO] [1795596092.551358343, 105.155000000]: fail to initialize, Frame[388], 55.130000[0m
+[0m[INFO] [1795596092.572339968, 105.175000000]: try to initialize[0m
+[0m[INFO] [1795596092.575282010, 105.180000000]: fail to initialize, Frame[389], 55.175000[0m
+[0m[INFO] [1795596092.595646593, 105.200000000]: try to initialize[0m
+[0m[INFO] [1795596092.598508343, 105.200000000]: fail to initialize, Frame[390], 55.305000[0m
+[0m[INFO] [1795596092.619051260, 105.220000000]: try to initialize[0m
+[0m[INFO] [1795596092.622359343, 105.225000000]: fail to initialize, Frame[391], 55.425000[0m
+[0m[INFO] [1795596092.641731676, 105.245000000]: try to initialize[0m
+[0m[INFO] [1795596092.645610593, 105.250000000]: fail to initialize, Frame[392], 55.585000[0m
+[0m[INFO] [1795596092.667008760, 105.270000000]: try to initialize[0m
+[0m[INFO] [1795596092.670195718, 105.275000000]: fail to initialize, Frame[393], 55.740000[0m
+[0m[INFO] [1795596092.691801343, 105.295000000]: try to initialize[0m
+[0m[INFO] [1795596092.695202843, 105.300000000]: fail to initialize, Frame[394], 55.880000[0m
+[0m[INFO] [1795596092.714799676, 105.320000000]: try to initialize[0m
+[0m[INFO] [1795596092.717689218, 105.320000000]: fail to initialize, Frame[395], 55.925000[0m
+[0m[INFO] [1795596092.737406093, 105.345000000]: try to initialize[0m
+[0m[INFO] [1795596092.740438510, 105.345000000]: fail to initialize, Frame[396], 56.135000[0m
+[0m[INFO] [1795596092.759697551, 105.365000000]: try to initialize[0m
+[0m[INFO] [1795596092.762542843, 105.370000000]: fail to initialize, Frame[397], 56.175000[0m
+[0m[INFO] [1795596092.781564093, 105.390000000]: try to initialize[0m
+[0m[INFO] [1795596092.784690843, 105.390000000]: fail to initialize, Frame[398], 56.300000[0m
+[0m[INFO] [1795596092.803481926, 105.410000000]: try to initialize[0m
+[0m[INFO] [1795596092.806267968, 105.410000000]: fail to initialize, Frame[399], 56.425000[0m
+[0m[INFO] [1795596092.825661760, 105.430000000]: try to initialize[0m
+[0m[INFO] [1795596092.828584968, 105.435000000]: fail to initialize, Frame[400], 56.625000[0m
+[0m[INFO] [1795596092.847190718, 105.455000000]: try to initialize[0m
+[0m[INFO] [1795596092.850699926, 105.455000000]: fail to initialize, Frame[401], 56.675000[0m
+[0m[INFO] [1795596092.869929260, 105.475000000]: try to initialize[0m
+[0m[INFO] [1795596092.872741843, 105.480000000]: fail to initialize, Frame[402], 56.805000[0m
+[0m[INFO] [1795596092.893027551, 105.500000000]: try to initialize[0m
+[0m[INFO] [1795596092.895972926, 105.500000000]: fail to initialize, Frame[403], 56.925000[0m
+[0m[INFO] [1795596092.917641760, 105.525000000]: try to initialize[0m
+[0m[INFO] [1795596092.921020551, 105.525000000]: fail to initialize, Frame[404], 57.060000[0m
+[0m[INFO] [1795596092.942060468, 105.550000000]: try to initialize[0m
+[0m[INFO] [1795596092.944828593, 105.550000000]: fail to initialize, Frame[405], 57.185000[0m
+[0m[INFO] [1795596092.963728010, 105.570000000]: try to initialize[0m
+[0m[INFO] [1795596092.968014468, 105.575000000]: fail to initialize, Frame[406], 57.310000[0m
+[0m[INFO] [1795596092.988117843, 105.590000000]: try to initialize[0m
+[0m[INFO] [1795596092.991229218, 105.595000000]: fail to initialize, Frame[407], 57.425000[0m
+[0m[INFO] [1795596093.010925343, 105.615000000]: try to initialize[0m
+[0m[INFO] [1795596093.013738593, 105.620000000]: fail to initialize, Frame[408], 57.570000[0m
+[0m[INFO] [1795596093.033335718, 105.640000000]: try to initialize[0m
+[0m[INFO] [1795596093.036262677, 105.640000000]: fail to initialize, Frame[409], 57.690000[0m
+[0m[INFO] [1795596093.057085843, 105.660000000]: try to initialize[0m
+[0m[INFO] [1795596093.060348302, 105.665000000]: fail to initialize, Frame[410], 57.810000[0m
+[0m[INFO] [1795596093.081990468, 105.685000000]: try to initialize[0m
+[0m[INFO] [1795596093.086128468, 105.690000000]: fail to initialize, Frame[411], 57.925000[0m
+[0m[INFO] [1795596093.107422010, 105.710000000]: try to initialize[0m
+[0m[INFO] [1795596093.110622593, 105.715000000]: fail to initialize, Frame[412], 58.130000[0m
+[0m[INFO] [1795596093.131062135, 105.735000000]: try to initialize[0m
+[0m[INFO] [1795596093.133861135, 105.740000000]: fail to initialize, Frame[413], 58.175000[0m
+[0m[INFO] [1795596093.153139343, 105.760000000]: try to initialize[0m
+[0m[INFO] [1795596093.155915302, 105.760000000]: fail to initialize, Frame[414], 58.300000[0m
+[0m[INFO] [1795596093.177636135, 105.785000000]: try to initialize[0m
+[0m[INFO] [1795596093.180721885, 105.785000000]: fail to initialize, Frame[415], 58.425000[0m
+[0m[INFO] [1795596093.203251427, 105.805000000]: try to initialize[0m
+[0m[INFO] [1795596093.206191843, 105.810000000]: fail to initialize, Frame[416], 58.625000[0m
+[0m[INFO] [1795596093.225446968, 105.825000000]: try to initialize[0m
+[0m[INFO] [1795596093.228256552, 105.830000000]: fail to initialize, Frame[417], 58.675000[0m
+[0m[INFO] [1795596093.247639343, 105.850000000]: try to initialize[0m
+[0m[INFO] [1795596093.250652302, 105.855000000]: fail to initialize, Frame[418], 58.800000[0m
+[0m[INFO] [1795596093.269823302, 105.875000000]: try to initialize[0m
+[0m[INFO] [1795596093.272647552, 105.875000000]: fail to initialize, Frame[419], 58.925000[0m
+[0m[INFO] [1795596093.292329385, 105.895000000]: try to initialize[0m
+[0m[INFO] [1795596093.296535010, 105.900000000]: fail to initialize, Frame[420], 59.125000[0m
+[0m[INFO] [1795596093.316243468, 105.920000000]: try to initialize[0m
+[0m[INFO] [1795596093.319034802, 105.920000000]: fail to initialize, Frame[421], 59.175000[0m
+[0m[INFO] [1795596093.338415927, 105.940000000]: try to initialize[0m
+[0m[INFO] [1795596093.341412927, 105.945000000]: fail to initialize, Frame[422], 59.305000[0m
+[0m[INFO] [1795596093.360476802, 105.965000000]: try to initialize[0m
+[0m[INFO] [1795596093.363429385, 105.965000000]: fail to initialize, Frame[423], 59.425000[0m
+[0m[INFO] [1795596093.384128343, 105.990000000]: try to initialize[0m
+[0m[INFO] [1795596093.387238885, 105.990000000]: fail to initialize, Frame[424], 59.630000[0m
+[0m[INFO] [1795596093.408459177, 106.015000000]: try to initialize[0m
+[0m[INFO] [1795596093.411918802, 106.015000000]: fail to initialize, Frame[425], 59.675000[0m
+[0m[INFO] [1795596093.432359760, 106.035000000]: try to initialize[0m
+[0m[INFO] [1795596093.435978718, 106.040000000]: fail to initialize, Frame[426], 59.800000[0m
+[0m[INFO] [1795596093.456273427, 106.060000000]: try to initialize[0m
+[0m[INFO] [1795596093.459809177, 106.065000000]: fail to initialize, Frame[427], 59.925000[0m
+[0m[INFO] [1795596093.481613427, 106.085000000]: try to initialize[0m
+[0m[INFO] [1795596093.484825052, 106.085000000]: fail to initialize, Frame[428], 60.050000[0m
+[0m[INFO] [1795596093.506444343, 106.105000000]: try to initialize[0m
+[0m[INFO] [1795596093.509620843, 106.110000000]: fail to initialize, Frame[429], 60.180000[0m
+[0m[INFO] [1795596093.529040177, 106.130000000]: try to initialize[0m
+[0m[INFO] [1795596093.532156177, 106.135000000]: fail to initialize, Frame[430], 60.300000[0m
+[0m[INFO] [1795596093.551817927, 106.155000000]: try to initialize[0m
+[0m[INFO] [1795596093.554668885, 106.155000000]: fail to initialize, Frame[431], 60.425000[0m
+[0m[INFO] [1795596093.576198468, 106.175000000]: try to initialize[0m
+[0m[INFO] [1795596093.578975593, 106.180000000]: fail to initialize, Frame[432], 60.610000[0m
+[0m[INFO] [1795596093.597952218, 106.200000000]: try to initialize[0m
+[0m[INFO] [1795596093.600994343, 106.200000000]: fail to initialize, Frame[433], 60.675000[0m
+[0m[INFO] [1795596093.621359677, 106.220000000]: try to initialize[0m
+[0m[INFO] [1795596093.625253635, 106.225000000]: fail to initialize, Frame[434], 60.800000[0m
+[0m[INFO] [1795596093.649727510, 106.250000000]: try to initialize[0m
+[0m[INFO] [1795596093.653423135, 106.255000000]: fail to initialize, Frame[435], 60.925000[0m
+[0m[INFO] [1795596093.675496260, 106.275000000]: try to initialize[0m
+[0m[INFO] [1795596093.678931510, 106.280000000]: fail to initialize, Frame[436], 61.130000[0m
+[0m[INFO] [1795596093.701196260, 106.300000000]: try to initialize[0m
+[0m[INFO] [1795596093.705379094, 106.305000000]: fail to initialize, Frame[437], 61.175000[0m
+[0m[INFO] [1795596093.727885594, 106.325000000]: try to initialize[0m
+[0m[INFO] [1795596093.731248427, 106.330000000]: fail to initialize, Frame[438], 61.300000[0m
+[0m[INFO] [1795596093.754112177, 106.355000000]: try to initialize[0m
+[0m[INFO] [1795596093.757855594, 106.355000000]: fail to initialize, Frame[439], 61.425000[0m
+[0m[INFO] [1795596093.780961219, 106.380000000]: try to initialize[0m
+[0m[INFO] [1795596093.785366552, 106.385000000]: fail to initialize, Frame[440], 61.620000[0m
+[0m[INFO] [1795596093.827099927, 106.420000000]: try to initialize[0m
+[0m[INFO] [1795596093.831632885, 106.425000000]: fail to initialize, Frame[441], 61.680000[0m
+[0m[INFO] [1795596093.865858010, 106.460000000]: try to initialize[0m
+[0m[INFO] [1795596093.872902969, 106.465000000]: fail to initialize, Frame[442], 61.805000[0m
+[0m[INFO] [1795596093.914749010, 106.510000000]: try to initialize[0m
+[0m[INFO] [1795596093.920900302, 106.515000000]: fail to initialize, Frame[443], 61.925000[0m
+[0m[INFO] [1795596093.961514219, 106.555000000]: try to initialize[0m
+[0m[INFO] [1795596093.978536219, 106.575000000]: fail to initialize, Frame[444], 62.105000[0m
+[0m[INFO] [1795596094.036115010, 106.630000000]: try to initialize[0m
+[0m[INFO] [1795596094.047519677, 106.645000000]: fail to initialize, Frame[445], 62.180000[0m
+[0m[INFO] [1795596094.098924260, 106.690000000]: try to initialize[0m
+[0m[INFO] [1795596094.109144010, 106.705000000]: fail to initialize, Frame[446], 62.300000[0m
+[0m[INFO] [1795596094.146255052, 106.740000000]: try to initialize[0m
+[0m[INFO] [1795596094.152311260, 106.745000000]: fail to initialize, Frame[447], 62.425000[0m
+[0m[INFO] [1795596094.176899969, 106.770000000]: try to initialize[0m
+[0m[INFO] [1795596094.181974094, 106.775000000]: fail to initialize, Frame[448], 62.645000[0m
+[0m[INFO] [1795596094.209553510, 106.805000000]: try to initialize[0m
+[0m[INFO] [1795596094.214850510, 106.810000000]: fail to initialize, Frame[449], 62.675000[0m
+[0m[INFO] [1795596094.275756885, 106.855000000]: try to initialize[0m
+[0m[INFO] [1795596094.283395260, 106.860000000]: fail to initialize, Frame[450], 62.800000[0m
+[0m[INFO] [1795596094.308149260, 106.885000000]: try to initialize[0m
+[0m[INFO] [1795596094.311370885, 106.890000000]: fail to initialize, Frame[451], 62.925000[0m
+[0m[INFO] [1795596094.334142677, 106.915000000]: try to initialize[0m
+[0m[INFO] [1795596094.338029719, 106.915000000]: fail to initialize, Frame[452], 63.130000[0m
+[0m[INFO] [1795596094.366273969, 106.950000000]: try to initialize[0m
+[0m[INFO] [1795596094.370559802, 106.955000000]: fail to initialize, Frame[453], 63.175000[0m
+[0m[INFO] [1795596094.394446094, 106.980000000]: try to initialize[0m
+[0m[INFO] [1795596094.397961177, 106.980000000]: fail to initialize, Frame[454], 63.300000[0m
+[0m[INFO] [1795596094.419833511, 107.005000000]: try to initialize[0m
+[0m[INFO] [1795596094.423862219, 107.010000000]: fail to initialize, Frame[455], 63.425000[0m
+[0m[INFO] [1795596094.447295177, 107.035000000]: try to initialize[0m
+[0m[INFO] [1795596094.450566052, 107.035000000]: fail to initialize, Frame[456], 63.625000[0m
+[0m[INFO] [1795596094.470381761, 107.055000000]: try to initialize[0m
+[0m[INFO] [1795596094.473843094, 107.060000000]: fail to initialize, Frame[457], 63.675000[0m
+[0m[INFO] [1795596094.494245469, 107.080000000]: try to initialize[0m
+[0m[INFO] [1795596094.499086677, 107.085000000]: fail to initialize, Frame[458], 63.800000[0m
+[0m[INFO] [1795596094.519695844, 107.105000000]: try to initialize[0m
+[0m[INFO] [1795596094.523694677, 107.110000000]: fail to initialize, Frame[459], 63.925000[0m
+[0m[INFO] [1795596094.544367052, 107.130000000]: try to initialize[0m
+[0m[INFO] [1795596094.548181386, 107.135000000]: fail to initialize, Frame[460], 64.120000[0m
+[0m[INFO] [1795596094.572139927, 107.160000000]: try to initialize[0m
+[0m[INFO] [1795596094.575375427, 107.160000000]: fail to initialize, Frame[461], 64.175000[0m
+[0m[INFO] [1795596094.601798969, 107.190000000]: try to initialize[0m
+[0m[INFO] [1795596094.607715386, 107.195000000]: fail to initialize, Frame[462], 64.305000[0m
+[0m[INFO] [1795596094.630012552, 107.220000000]: try to initialize[0m
+[0m[INFO] [1795596094.633414636, 107.220000000]: fail to initialize, Frame[463], 64.425000[0m
+[0m[INFO] [1795596094.654669052, 107.245000000]: try to initialize[0m
+[0m[INFO] [1795596094.658469052, 107.245000000]: fail to initialize, Frame[464], 64.550000[0m
+[0m[INFO] [1795596094.678743052, 107.270000000]: try to initialize[0m
+[0m[INFO] [1795596094.682335011, 107.270000000]: fail to initialize, Frame[465], 64.680000[0m
+[0m[INFO] [1795596094.703377219, 107.295000000]: try to initialize[0m
+[0m[INFO] [1795596094.706963552, 107.300000000]: fail to initialize, Frame[466], 64.800000[0m
+[0m[INFO] [1795596094.726175427, 107.320000000]: try to initialize[0m
+[0m[INFO] [1795596094.729468844, 107.320000000]: fail to initialize, Frame[467], 64.925000[0m
+[0m[INFO] [1795596094.750274386, 107.345000000]: try to initialize[0m
+[0m[INFO] [1795596094.754245844, 107.345000000]: fail to initialize, Frame[468], 65.130000[0m
+[0m[INFO] [1795596094.778594927, 107.370000000]: try to initialize[0m
+[0m[INFO] [1795596094.783115594, 107.375000000]: fail to initialize, Frame[469], 65.175000[0m
+[0m[INFO] [1795596094.803988636, 107.400000000]: try to initialize[0m
+[0m[INFO] [1795596094.809487594, 107.405000000]: fail to initialize, Frame[470], 65.300000[0m
+[0m[INFO] [1795596094.832237552, 107.425000000]: try to initialize[0m
+[0m[INFO] [1795596094.835317177, 107.430000000]: fail to initialize, Frame[471], 65.425000[0m
+[0m[INFO] [1795596094.856657719, 107.450000000]: try to initialize[0m
+[0m[INFO] [1795596094.859926052, 107.455000000]: fail to initialize, Frame[472], 65.620000[0m
+[0m[INFO] [1795596094.881431511, 107.475000000]: try to initialize[0m
+[0m[INFO] [1795596094.884409136, 107.480000000]: fail to initialize, Frame[473], 65.675000[0m
+[0m[INFO] [1795596094.905738927, 107.500000000]: try to initialize[0m
+[0m[INFO] [1795596094.909583677, 107.505000000]: fail to initialize, Frame[474], 65.805000[0m
+[0m[INFO] [1795596094.935579677, 107.530000000]: try to initialize[0m
+[0m[INFO] [1795596094.939596844, 107.535000000]: fail to initialize, Frame[475], 65.925000[0m
+[0m[INFO] [1795596094.964377011, 107.560000000]: try to initialize[0m
+[0m[INFO] [1795596094.970275802, 107.565000000]: fail to initialize, Frame[476], 66.140000[0m
+[0m[INFO] [1795596094.992271761, 107.585000000]: try to initialize[0m
+[0m[INFO] [1795596094.996216511, 107.590000000]: fail to initialize, Frame[477], 66.175000[0m
+[0m[INFO] [1795596095.021285344, 107.615000000]: try to initialize[0m
+[0m[INFO] [1795596095.024774886, 107.620000000]: fail to initialize, Frame[478], 66.300000[0m
+[0m[INFO] [1795596095.045297552, 107.640000000]: try to initialize[0m
+[0m[INFO] [1795596095.049087261, 107.645000000]: fail to initialize, Frame[479], 66.425000[0m
+[0m[INFO] [1795596095.072144636, 107.670000000]: try to initialize[0m
+[0m[INFO] [1795596095.075561719, 107.670000000]: fail to initialize, Frame[480], 66.625000[0m
+[0m[INFO] [1795596095.095343761, 107.690000000]: try to initialize[0m
+[0m[INFO] [1795596095.098393886, 107.695000000]: fail to initialize, Frame[481], 66.675000[0m
+[0m[INFO] [1795596095.118557053, 107.715000000]: try to initialize[0m
+[0m[INFO] [1795596095.122110886, 107.715000000]: fail to initialize, Frame[482], 66.800000[0m
+[0m[INFO] [1795596095.142697136, 107.740000000]: try to initialize[0m
+[0m[INFO] [1795596095.145708094, 107.740000000]: fail to initialize, Frame[483], 66.930000[0m
+[0m[INFO] [1795596095.168316511, 107.765000000]: try to initialize[0m
+[0m[INFO] [1795596095.172352344, 107.765000000]: fail to initialize, Frame[484], 67.050000[0m
+[0m[INFO] [1795596095.195089761, 107.790000000]: try to initialize[0m
+[0m[INFO] [1795596095.198584344, 107.795000000]: fail to initialize, Frame[485], 67.175000[0m
+[0m[INFO] [1795596095.223519553, 107.820000000]: try to initialize[0m
+[0m[INFO] [1795596095.226465178, 107.820000000]: fail to initialize, Frame[486], 67.300000[0m
+[0m[INFO] [1795596095.270786761, 107.860000000]: try to initialize[0m
+[0m[INFO] [1795596095.277250511, 107.865000000]: fail to initialize, Frame[487], 67.425000[0m
+[0m[INFO] [1795596095.305115178, 107.895000000]: try to initialize[0m
+[0m[INFO] [1795596095.309681803, 107.900000000]: fail to initialize, Frame[488], 67.650000[0m
+[0m[INFO] [1795596095.336682678, 107.920000000]: try to initialize[0m
+[0m[INFO] [1795596095.342434803, 107.925000000]: fail to initialize, Frame[489], 67.685000[0m
+[0m[INFO] [1795596095.366799344, 107.950000000]: try to initialize[0m
+[0m[INFO] [1795596095.369997094, 107.955000000]: fail to initialize, Frame[490], 67.810000[0m
+[0m[INFO] [1795596095.392705344, 107.980000000]: try to initialize[0m
+[0m[INFO] [1795596095.395975219, 107.980000000]: fail to initialize, Frame[491], 67.925000[0m
+[0m[INFO] [1795596095.418069261, 108.005000000]: try to initialize[0m
+[0m[INFO] [1795596095.421274011, 108.005000000]: fail to initialize, Frame[492], 68.050000[0m
+[0m[INFO] [1795596095.443593386, 108.030000000]: try to initialize[0m
+[0m[INFO] [1795596095.446971261, 108.035000000]: fail to initialize, Frame[493], 68.175000[0m
+[0m[INFO] [1795596095.468368344, 108.055000000]: try to initialize[0m
+[0m[INFO] [1795596095.471520136, 108.060000000]: fail to initialize, Frame[494], 68.300000[0m
+[0m[INFO] [1795596095.492726469, 108.080000000]: try to initialize[0m
+[0m[INFO] [1795596095.496280178, 108.085000000]: fail to initialize, Frame[495], 68.425000[0m
+[0m[INFO] [1795596095.520244178, 108.110000000]: try to initialize[0m
+[0m[INFO] [1795596095.523624553, 108.110000000]: fail to initialize, Frame[496], 68.650000[0m
+[0m[INFO] [1795596095.546394261, 108.135000000]: try to initialize[0m
+[0m[INFO] [1795596095.550331553, 108.140000000]: fail to initialize, Frame[497], 68.715000[0m
+[0m[INFO] [1795596095.574902886, 108.165000000]: try to initialize[0m
+[0m[INFO] [1795596095.578307469, 108.170000000]: fail to initialize, Frame[498], 68.880000[0m
+[0m[INFO] [1795596095.601470886, 108.190000000]: try to initialize[0m
+[0m[INFO] [1795596095.604891469, 108.195000000]: fail to initialize, Frame[499], 68.945000[0m
+[0m[INFO] [1795596095.628009344, 108.220000000]: try to initialize[0m
+[0m[INFO] [1795596095.632204178, 108.225000000]: fail to initialize, Frame[500], 69.105000[0m
+[0m[INFO] [1795596095.655709803, 108.245000000]: try to initialize[0m
+[0m[INFO] [1795596095.658939303, 108.250000000]: fail to initialize, Frame[501], 69.275000[0m
+[0m[INFO] [1795596095.682600136, 108.275000000]: try to initialize[0m
+[0m[INFO] [1795596095.686809136, 108.280000000]: fail to initialize, Frame[502], 69.445000[0m
+[0m[INFO] [1795596095.714338761, 108.305000000]: try to initialize[0m
+[0m[INFO] [1795596095.717761261, 108.310000000]: fail to initialize, Frame[503], 69.605000[0m
+[0m[INFO] [1795596095.739778053, 108.335000000]: try to initialize[0m
+[0m[INFO] [1795596095.742959386, 108.335000000]: fail to initialize, Frame[504], 69.780000[0m
+[0m[INFO] [1795596095.764413761, 108.360000000]: try to initialize[0m
+[0m[INFO] [1795596095.767537595, 108.360000000]: fail to initialize, Frame[505], 69.935000[0m
+[0m[INFO] [1795596095.788191303, 108.385000000]: try to initialize[0m
+[0m[INFO] [1795596095.791382136, 108.385000000]: fail to initialize, Frame[506], 70.010000[0m
+[0m[INFO] [1795596095.811939720, 108.405000000]: try to initialize[0m
+[0m[INFO] [1795596095.815172428, 108.410000000]: fail to initialize, Frame[507], 70.165000[0m
+[0m[INFO] [1795596095.835981720, 108.430000000]: try to initialize[0m
+[0m[INFO] [1795596095.838993053, 108.435000000]: fail to initialize, Frame[508], 70.340000[0m
+[0m[INFO] [1795596095.861073886, 108.455000000]: try to initialize[0m
+[0m[INFO] [1795596095.865321095, 108.460000000]: fail to initialize, Frame[509], 70.505000[0m
+[0m[INFO] [1795596095.889185928, 108.485000000]: try to initialize[0m
+[0m[INFO] [1795596095.892806595, 108.485000000]: fail to initialize, Frame[510], 70.690000[0m
+[0m[INFO] [1795596095.914610011, 108.510000000]: try to initialize[0m
+[0m[INFO] [1795596095.917616636, 108.510000000]: fail to initialize, Frame[511], 70.855000[0m
+[0m[INFO] [1795596095.938228720, 108.535000000]: try to initialize[0m
+[0m[INFO] [1795596095.941782303, 108.535000000]: fail to initialize, Frame[512], 71.030000[0m
+[0m[INFO] [1795596095.962829011, 108.560000000]: try to initialize[0m
+[0m[INFO] [1795596095.965793220, 108.560000000]: fail to initialize, Frame[513], 71.360000[0m
+[0m[INFO] [1795596095.986480595, 108.585000000]: try to initialize[0m
+[0m[INFO] [1795596095.989555553, 108.585000000]: fail to initialize, Frame[514], 71.520000[0m
+[0m[INFO] [1795596096.012998136, 108.610000000]: try to initialize[0m
+[0m[INFO] [1795596096.016380428, 108.615000000]: fail to initialize, Frame[515], 71.775000[0m
+[0m[INFO] [1795596096.037906886, 108.635000000]: try to initialize[0m
+[0m[INFO] [1795596096.041317136, 108.640000000]: fail to initialize, Frame[516], 71.940000[0m
+[0m[INFO] [1795596096.062025678, 108.660000000]: try to initialize[0m
+[0m[INFO] [1795596096.065421428, 108.665000000]: fail to initialize, Frame[517], 72.100000[0m
+[0m[INFO] [1795596096.088032928, 108.685000000]: try to initialize[0m
+[0m[INFO] [1795596096.090801303, 108.690000000]: fail to initialize, Frame[518], 72.270000[0m
+[0m[INFO] [1795596096.110987636, 108.710000000]: try to initialize[0m
+[0m[INFO] [1795596096.114225636, 108.715000000]: fail to initialize, Frame[519], 72.450000[0m
+[0m[INFO] [1795596096.134853095, 108.735000000]: try to initialize[0m
+[0m[INFO] [1795596096.138016970, 108.735000000]: fail to initialize, Frame[520], 72.620000[0m
+[0m[INFO] [1795596096.158926428, 108.755000000]: try to initialize[0m
+[0m[INFO] [1795596096.162392386, 108.760000000]: fail to initialize, Frame[521], 72.785000[0m
+[0m[INFO] [1795596096.184139928, 108.780000000]: try to initialize[0m
+[0m[INFO] [1795596096.187528178, 108.785000000]: fail to initialize, Frame[522], 72.945000[0m
+[0m[INFO] [1795596096.207827178, 108.805000000]: try to initialize[0m
+[0m[INFO] [1795596096.211023345, 108.810000000]: fail to initialize, Frame[523], 73.105000[0m
+[0m[INFO] [1795596096.231611761, 108.830000000]: try to initialize[0m
+[0m[INFO] [1795596096.234523136, 108.835000000]: fail to initialize, Frame[524], 73.260000[0m
+[0m[INFO] [1795596096.254497011, 108.855000000]: try to initialize[0m
+[0m[INFO] [1795596096.257476678, 108.855000000]: fail to initialize, Frame[525], 73.405000[0m
+[0m[INFO] [1795596096.277486553, 108.875000000]: try to initialize[0m
+[0m[INFO] [1795596096.280656511, 108.880000000]: fail to initialize, Frame[526], 73.565000[0m
+[0m[INFO] [1795596096.299409470, 108.900000000]: try to initialize[0m
+[0m[INFO] [1795596096.302634470, 108.905000000]: fail to initialize, Frame[527], 73.745000[0m
+[0m[INFO] [1795596096.322432553, 108.925000000]: try to initialize[0m
+[0m[INFO] [1795596096.325447178, 108.925000000]: fail to initialize, Frame[528], 73.920000[0m
+[0m[INFO] [1795596096.344796595, 108.945000000]: try to initialize[0m
+[0m[INFO] [1795596096.347822595, 108.950000000]: fail to initialize, Frame[529], 74.090000[0m
+[0m[INFO] [1795596096.367365595, 108.970000000]: try to initialize[0m
+[0m[INFO] [1795596096.370365553, 108.970000000]: fail to initialize, Frame[530], 74.250000[0m
+[0m[INFO] [1795596096.390565511, 108.990000000]: try to initialize[0m
+[0m[INFO] [1795596096.393752886, 108.995000000]: fail to initialize, Frame[531], 74.385000[0m
+[0m[INFO] [1795596096.415527345, 109.015000000]: try to initialize[0m
+[0m[INFO] [1795596096.419001261, 109.020000000]: fail to initialize, Frame[532], 74.540000[0m
+[0m[INFO] [1795596096.443699095, 109.045000000]: try to initialize[0m
+[0m[INFO] [1795596096.446994428, 109.050000000]: fail to initialize, Frame[533], 74.690000[0m
+[0m[INFO] [1795596096.470998178, 109.075000000]: try to initialize[0m
+[0m[INFO] [1795596096.474253637, 109.075000000]: fail to initialize, Frame[534], 74.750000[0m
+[0m[INFO] [1795596096.497466053, 109.100000000]: try to initialize[0m
+[0m[INFO] [1795596096.500793012, 109.105000000]: fail to initialize, Frame[535], 74.890000[0m
+[0m[INFO] [1795596096.522146553, 109.125000000]: try to initialize[0m
+[0m[INFO] [1795596096.525468845, 109.125000000]: fail to initialize, Frame[536], 75.030000[0m
+[0m[INFO] [1795596096.548473595, 109.150000000]: try to initialize[0m
+[0m[INFO] [1795596096.551996762, 109.150000000]: fail to initialize, Frame[537], 75.175000[0m
+[0m[INFO] [1795596096.575052178, 109.175000000]: try to initialize[0m
+[0m[INFO] [1795596096.578506428, 109.175000000]: fail to initialize, Frame[538], 75.315000[0m
+[0m[INFO] [1795596096.600438845, 109.200000000]: try to initialize[0m
+[0m[INFO] [1795596096.603974887, 109.200000000]: fail to initialize, Frame[539], 75.375000[0m
+[0m[INFO] [1795596096.628875262, 109.225000000]: try to initialize[0m
+[0m[INFO] [1795596096.632243803, 109.230000000]: fail to initialize, Frame[540], 75.525000[0m
+[0m[INFO] [1795596096.657512387, 109.255000000]: try to initialize[0m
+[0m[INFO] [1795596096.661359803, 109.260000000]: fail to initialize, Frame[541], 75.680000[0m
+[0m[INFO] [1795596096.686986428, 109.285000000]: try to initialize[0m
+[0m[INFO] [1795596096.692328637, 109.290000000]: fail to initialize, Frame[542], 75.755000[0m
+[0m[INFO] [1795596096.716675928, 109.315000000]: try to initialize[0m
+[0m[INFO] [1795596096.720699220, 109.320000000]: fail to initialize, Frame[543], 75.925000[0m
+[0m[INFO] [1795596096.745334512, 109.345000000]: try to initialize[0m
+[0m[INFO] [1795596096.749365928, 109.345000000]: fail to initialize, Frame[544], 76.085000[0m
+[0m[INFO] [1795596096.773667470, 109.370000000]: try to initialize[0m
+[0m[INFO] [1795596096.777090845, 109.375000000]: fail to initialize, Frame[545], 76.265000[0m
+[0m[INFO] [1795596096.797896803, 109.395000000]: try to initialize[0m
+[0m[INFO] [1795596096.800801845, 109.400000000]: fail to initialize, Frame[546], 76.440000[0m
+[0m[INFO] [1795596096.821971512, 109.420000000]: try to initialize[0m
+[0m[INFO] [1795596096.824864012, 109.425000000]: fail to initialize, Frame[547], 76.530000[0m
+[0m[INFO] [1795596096.845059220, 109.445000000]: try to initialize[0m
+[0m[INFO] [1795596096.848325303, 109.445000000]: fail to initialize, Frame[548], 76.800000[0m
+[0m[INFO] [1795596096.868140762, 109.465000000]: try to initialize[0m
+[0m[INFO] [1795596096.871272095, 109.470000000]: fail to initialize, Frame[549], 76.970000[0m
+[0m[INFO] [1795596096.892353845, 109.490000000]: try to initialize[0m
+[0m[INFO] [1795596096.895762887, 109.495000000]: fail to initialize, Frame[550], 77.140000[0m
+[0m[INFO] [1795596096.917452845, 109.515000000]: try to initialize[0m
+[0m[INFO] [1795596096.920803637, 109.520000000]: fail to initialize, Frame[551], 77.295000[0m
+[0m[INFO] [1795596096.941716970, 109.540000000]: try to initialize[0m
+[0m[INFO] [1795596096.945374178, 109.545000000]: fail to initialize, Frame[552], 77.460000[0m
+[0m[INFO] [1795596096.966291095, 109.565000000]: try to initialize[0m
+[0m[INFO] [1795596096.969735428, 109.570000000]: fail to initialize, Frame[553], 77.625000[0m
+[0m[INFO] [1795596096.991995970, 109.590000000]: try to initialize[0m
+[0m[INFO] [1795596096.996111387, 109.590000000]: fail to initialize, Frame[554], 77.785000[0m
+[0m[INFO] [1795596097.023245012, 109.620000000]: try to initialize[0m
+[0m[INFO] [1795596097.026520762, 109.625000000]: fail to initialize, Frame[555], 77.945000[0m
+[0m[INFO] [1795596097.046553303, 109.645000000]: try to initialize[0m
+[0m[INFO] [1795596097.049449845, 109.650000000]: fail to initialize, Frame[556], 78.100000[0m
+[0m[INFO] [1795596097.070502678, 109.670000000]: try to initialize[0m
+[0m[INFO] [1795596097.073655928, 109.670000000]: fail to initialize, Frame[557], 78.275000[0m
+[0m[INFO] [1795596097.094070262, 109.695000000]: try to initialize[0m
+[0m[INFO] [1795596097.097167803, 109.695000000]: fail to initialize, Frame[558], 78.435000[0m
+[0m[INFO] [1795596097.116444887, 109.715000000]: try to initialize[0m
+[0m[INFO] [1795596097.119103053, 109.720000000]: fail to initialize, Frame[559], 78.505000[0m
+[0m[INFO] [1795596097.138100012, 109.735000000]: try to initialize[0m
+[0m[INFO] [1795596097.141074970, 109.740000000]: fail to initialize, Frame[560], 78.665000[0m
+[0m[INFO] [1795596097.160301387, 109.760000000]: try to initialize[0m
+[0m[INFO] [1795596097.163106303, 109.760000000]: fail to initialize, Frame[561], 78.835000[0m
+[0m[INFO] [1795596097.181855887, 109.780000000]: try to initialize[0m
+[0m[INFO] [1795596097.184677929, 109.785000000]: fail to initialize, Frame[562], 78.995000[0m
+[0m[INFO] [1795596097.204206304, 109.800000000]: try to initialize[0m
+[0m[INFO] [1795596097.207017470, 109.805000000]: fail to initialize, Frame[563], 79.155000[0m
+[0m[INFO] [1795596097.226592679, 109.825000000]: try to initialize[0m
+[0m[INFO] [1795596097.229367637, 109.825000000]: fail to initialize, Frame[564], 79.320000[0m
+[0m[INFO] [1795596097.248851054, 109.845000000]: try to initialize[0m
+[0m[INFO] [1795596097.251681762, 109.850000000]: fail to initialize, Frame[565], 79.480000[0m
+[0m[INFO] [1795596097.271218137, 109.870000000]: try to initialize[0m
+[0m[INFO] [1795596097.274173179, 109.870000000]: fail to initialize, Frame[566], 79.640000[0m
+[0m[INFO] [1795596097.293339429, 109.890000000]: try to initialize[0m
+[0m[INFO] [1795596097.296328595, 109.895000000]: fail to initialize, Frame[567], 79.795000[0m
+[0m[INFO] [1795596097.318963887, 109.915000000]: try to initialize[0m
+[0m[INFO] [1795596097.323143595, 109.920000000]: fail to initialize, Frame[568], 79.950000[0m
+[0m[INFO] [1795596097.343714179, 109.940000000]: try to initialize[0m
+[0m[INFO] [1795596097.346751137, 109.940000000]: fail to initialize, Frame[569], 80.095000[0m
+[0m[INFO] [1795596097.366146054, 109.960000000]: try to initialize[0m
+[0m[INFO] [1795596097.369098012, 109.965000000]: fail to initialize, Frame[570], 80.245000[0m
+[0m[INFO] [1795596097.389375220, 109.985000000]: try to initialize[0m
+[0m[INFO] [1795596097.392278012, 109.990000000]: fail to initialize, Frame[571], 80.385000[0m
+[0m[INFO] [1795596097.413648470, 110.010000000]: try to initialize[0m
+[0m[INFO] [1795596097.416556429, 110.010000000]: fail to initialize, Frame[572], 80.455000[0m
+[0m[INFO] [1795596097.436658554, 110.035000000]: try to initialize[0m
+[0m[INFO] [1795596097.439754304, 110.035000000]: fail to initialize, Frame[573], 80.605000[0m
+[0m[INFO] [1795596097.460331470, 110.055000000]: try to initialize[0m
+[0m[INFO] [1795596097.463436637, 110.060000000]: fail to initialize, Frame[574], 80.765000[0m
+[0m[INFO] [1795596097.482391054, 110.080000000]: try to initialize[0m
+[0m[INFO] [1795596097.485262387, 110.080000000]: fail to initialize, Frame[575], 80.915000[0m
+[0m[INFO] [1795596097.504838887, 110.100000000]: try to initialize[0m
+[0m[INFO] [1795596097.507756804, 110.105000000]: fail to initialize, Frame[576], 81.055000[0m
+[0m[INFO] [1795596097.526476054, 110.115000000]: try to initialize[0m
+[0m[INFO] [1795596097.529323304, 110.125000000]: fail to initialize, Frame[577], 81.225000[0m
+[0m[INFO] [1795596097.549626179, 110.145000000]: try to initialize[0m
+[0m[INFO] [1795596097.552736012, 110.145000000]: fail to initialize, Frame[578], 81.375000[0m
+[0m[INFO] [1795596097.575193595, 110.170000000]: try to initialize[0m
+[0m[INFO] [1795596097.578904554, 110.170000000]: fail to initialize, Frame[579], 81.440000[0m
+[0m[INFO] [1795596097.599863637, 110.195000000]: try to initialize[0m
+[0m[INFO] [1795596097.602789387, 110.195000000]: fail to initialize, Frame[580], 81.595000[0m
+[0m[INFO] [1795596097.621402387, 110.215000000]: try to initialize[0m
+[0m[INFO] [1795596097.624556887, 110.220000000]: fail to initialize, Frame[581], 81.740000[0m
+[0m[INFO] [1795596097.645208845, 110.240000000]: try to initialize[0m
+[0m[INFO] [1795596097.648161720, 110.245000000]: fail to initialize, Frame[582], 81.890000[0m
+[0m[INFO] [1795596097.669851012, 110.265000000]: try to initialize[0m
+[0m[INFO] [1795596097.673023679, 110.270000000]: fail to initialize, Frame[583], 82.030000[0m
+[0m[INFO] [1795596097.693529179, 110.290000000]: try to initialize[0m
+[0m[INFO] [1795596097.696658470, 110.290000000]: fail to initialize, Frame[584], 82.185000[0m
+[0m[INFO] [1795596097.716801512, 110.310000000]: try to initialize[0m
+[0m[INFO] [1795596097.719631262, 110.315000000]: fail to initialize, Frame[585], 82.335000[0m
+[0m[INFO] [1795596097.738989929, 110.335000000]: try to initialize[0m
+[0m[INFO] [1795596097.741936804, 110.340000000]: fail to initialize, Frame[586], 82.405000[0m
+[0m[INFO] [1795596097.761211804, 110.355000000]: try to initialize[0m
+[0m[INFO] [1795596097.764158637, 110.360000000]: fail to initialize, Frame[587], 82.550000[0m
+[0m[INFO] [1795596097.784010637, 110.380000000]: try to initialize[0m
+[0m[INFO] [1795596097.786818554, 110.385000000]: fail to initialize, Frame[588], 82.670000[0m
+[0m[INFO] [1795596097.806090762, 110.405000000]: try to initialize[0m
+[0m[INFO] [1795596097.809156345, 110.405000000]: fail to initialize, Frame[589], 82.830000[0m
+[0m[INFO] [1795596097.829385095, 110.425000000]: try to initialize[0m
+[0m[INFO] [1795596097.832361095, 110.430000000]: fail to initialize, Frame[590], 82.900000[0m
+[0m[INFO] [1795596097.851722387, 110.450000000]: try to initialize[0m
+[0m[INFO] [1795596097.854582637, 110.450000000]: fail to initialize, Frame[591], 83.045000[0m
+[0m[INFO] [1795596097.873663179, 110.470000000]: try to initialize[0m
+[0m[INFO] [1795596097.876388762, 110.475000000]: fail to initialize, Frame[592], 83.185000[0m
+[0m[INFO] [1795596097.895606012, 110.495000000]: try to initialize[0m
+[0m[INFO] [1795596097.898491387, 110.495000000]: fail to initialize, Frame[593], 83.325000[0m
+[0m[INFO] [1795596097.917982929, 110.515000000]: try to initialize[0m
+[0m[INFO] [1795596097.920769512, 110.515000000]: fail to initialize, Frame[594], 83.400000[0m
+[0m[INFO] [1795596097.939589762, 110.535000000]: try to initialize[0m
+[0m[INFO] [1795596097.942388596, 110.540000000]: fail to initialize, Frame[595], 83.540000[0m
+[0m[INFO] [1795596097.961961387, 110.560000000]: try to initialize[0m
+[0m[INFO] [1795596097.964693637, 110.560000000]: fail to initialize, Frame[596], 83.685000[0m
+[0m[INFO] [1795596097.984931387, 110.580000000]: try to initialize[0m
+[0m[INFO] [1795596097.987674554, 110.580000000]: fail to initialize, Frame[597], 83.840000[0m
+[0m[INFO] [1795596098.007353221, 110.605000000]: try to initialize[0m
+[0m[INFO] [1795596098.010119137, 110.605000000]: fail to initialize, Frame[598], 83.905000[0m
+[0m[INFO] [1795596098.029465346, 110.625000000]: try to initialize[0m
+[0m[INFO] [1795596098.032299387, 110.630000000]: fail to initialize, Frame[599], 84.050000[0m
+[0m[INFO] [1795596098.050854804, 110.650000000]: try to initialize[0m
+[0m[INFO] [1795596098.053531846, 110.650000000]: fail to initialize, Frame[600], 84.205000[0m
+[0m[INFO] [1795596098.072495054, 110.670000000]: try to initialize[0m
+[0m[INFO] [1795596098.075378221, 110.670000000]: fail to initialize, Frame[601], 84.355000[0m
+[0m[INFO] [1795596098.094169471, 110.690000000]: try to initialize[0m
+[0m[INFO] [1795596098.097398721, 110.695000000]: fail to initialize, Frame[602], 84.395000[0m
+[0m[INFO] [1795596098.120583429, 110.720000000]: try to initialize[0m
+[0m[INFO] [1795596098.124128762, 110.720000000]: fail to initialize, Frame[603], 84.525000[0m
+[0m[INFO] [1795596098.146546762, 110.745000000]: try to initialize[0m
+[0m[INFO] [1795596098.149573637, 110.745000000]: fail to initialize, Frame[604], 84.640000[0m
+[0m[INFO] [1795596098.168880929, 110.765000000]: try to initialize[0m
+[0m[INFO] [1795596098.172636971, 110.770000000]: fail to initialize, Frame[605], 84.770000[0m
+[0m[INFO] [1795596098.192710304, 110.790000000]: try to initialize[0m
+[0m[INFO] [1795596098.195882929, 110.790000000]: fail to initialize, Frame[606], 84.890000[0m
+[0m[INFO] [1795596098.217221971, 110.815000000]: try to initialize[0m
+[0m[INFO] [1795596098.217801179, 110.815000000]: create new preintegration from KF with bias: 0.000181308 -0.00797583 -0.111146 0.00136323 -0.000463698 0.0226839[0m
+[0m[INFO] [1795596098.396591179, 110.990000000]: initialization is done, Frame[607], 85.015000[0m
+[0m[INFO] [1795596099.271238096, 111.840000000]: create new KF[44] bias(acc gyros):0.000181308,-0.00797583,-0.111146,0.00136323,-0.000463698,0.0226839[0m
+[0m[INFO] [1795596099.613104721, 112.175000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596104.776072376, 117.350000000]: create new KF[45] bias(acc gyros):0.000161953,-0.00735165,-0.1081,0.00127602,-0.000447984,0.0226832[0m
+[0m[INFO] [1795596106.166209960, 118.735000000]: create new KF[46] bias(acc gyros):0.00103349,-0.00486838,-0.106289,0.0011157,-0.000401867,0.0226914[0m
+[0m[INFO] [1795596111.234353838, 123.800000000]: create new KF[47] bias(acc gyros):0.0011494,-0.00446343,-0.106814,0.00104564,-0.00038303,0.0226931[0m
+[0m[INFO] [1795596115.945124006, 128.495000000]: create new KF[48] bias(acc gyros):0.00112021,-0.00417935,-0.109992,0.000977647,-0.000371032,0.0226716[0m
+[0m[INFO] [1795596121.249620259, 133.795000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596121.587723676, 134.140000000]: try to initialize[0m
+[0m[INFO] [1795596121.588557676, 134.140000000]: create new preintegration from KF with bias: 0.000678519 -0.00430679 -0.117885 0.000969765 -0.000364255 0.0226129[0m
+[0m[INFO] [1795596121.855725759, 134.405000000]: initialization is done, Frame[715], 98.520000[0m
+[0m[INFO] [1795596122.598724593, 135.150000000]: create new KF[50] bias(acc gyros):0.000678519,-0.00430679,-0.117885,0.000969765,-0.000364255,0.0226129[0m
+[0m[INFO] [1795596122.770406385, 135.320000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596127.818993345, 140.365000000]: create new KF[51] bias(acc gyros):0.00112417,-0.00419041,-0.109987,0.000977696,-0.000371039,0.0226716[0m
+[0m[INFO] [1795596128.806778638, 141.350000000]: create new KF[52] bias(acc gyros):0.00201571,-0.00652415,-0.108107,0.00113896,-0.000320524,0.0226578[0m
+[0m[INFO] [1795596131.899801583, 144.445000000]: create new KF[53] bias(acc gyros):0.00208326,-0.00690173,-0.108683,0.00120355,-0.000304352,0.0226446[0m
+[0m[INFO] [1795596134.461604626, 147.000000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596134.880783626, 147.420000000]: try to initialize[0m
+[0m[INFO] [1795596134.881442793, 147.420000000]: create new preintegration from KF with bias: 0.00200788 -0.00719875 -0.111864 0.00125253 -0.000298132 0.0226169[0m
+[0m[INFO] [1795596135.069022751, 147.610000000]: initialization is done, Frame[784], 107.275000[0m
+[0m[INFO] [1795596135.462188501, 148.005000000]: create new KF[55] bias(acc gyros):0.00200788,-0.00719875,-0.111864,0.00125253,-0.000298132,0.0226169[0m
+[0m[INFO] [1795596135.579976627, 148.120000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596139.706271295, 152.240000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596139.759183670, 152.290000000]: try to initialize[0m
+[0m[INFO] [1795596139.759698295, 152.290000000]: create new preintegration from KF with bias: 0.00209017 -0.00691102 -0.108678 0.0012036 -0.000304346 0.0226445[0m
+[0m[INFO] [1795596140.044595920, 152.575000000]: initialization is done, Frame[806], 110.100000[0m
+[0m[INFO] [1795596140.432646171, 152.965000000]: create new KF[57] bias(acc gyros):0.00209017,-0.00691102,-0.108678,0.0012036,-0.000304346,0.0226445[0m
+[0m[INFO] [1795596140.559778337, 153.090000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596144.811771631, 157.340000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596145.094223631, 157.620000000]: try to initialize[0m
+[0m[INFO] [1795596145.094783298, 157.620000000]: create new preintegration from KF with bias: 0.00201016 -0.00720011 -0.111862 0.00125254 -0.000298129 0.0226168[0m
+[0m[INFO] [1795596145.391213631, 157.915000000]: initialization is done, Frame[832], 113.965000[0m
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+[0m[INFO] [1795596145.526444423, 158.050000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596145.575328798, 158.100000000]: try to initialize[0m
+[0m[INFO] [1795596145.575977798, 158.100000000]: create new preintegration from KF with bias: 0.00201016 -0.00720011 -0.111862 0.00125254 -0.000298129 0.0226168[0m
+[0m[INFO] [1795596145.753719215, 158.280000000]: initialization is done, Frame[834], 114.250000[0m
+[0m[INFO] [1795596146.142268798, 158.670000000]: create new KF[60] bias(acc gyros):0.00201016,-0.00720011,-0.111862,0.00125254,-0.000298129,0.0226168[0m
+[0m[INFO] [1795596146.287668257, 158.820000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596149.622833758, 162.145000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596150.300916217, 162.820000000]: try to initialize[0m
+[0m[INFO] [1795596150.304420592, 162.825000000]: fail to initialize, Frame[856], 117.000000[0m
+[0m[INFO] [1795596150.324065217, 162.845000000]: try to initialize[0m
+[0m[INFO] [1795596150.324622384, 162.845000000]: create new preintegration from KF with bias: 0.00201349 -0.00720521 -0.111863 0.00125256 -0.000298123 0.0226168[0m
+[0m[INFO] [1795596150.655858675, 163.180000000]: initialization is done, Frame[857], 117.150000[0m
+[0m[INFO] [1795596150.996578509, 163.520000000]: create new KF[62] bias(acc gyros):0.00201349,-0.00720521,-0.111863,0.00125256,-0.000298123,0.0226168[0m
+[0m[INFO] [1795596151.121968092, 163.645000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596154.669326386, 167.185000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596155.115888511, 167.625000000]: try to initialize[0m
+[0m[INFO] [1795596155.116467303, 167.630000000]: create new preintegration from KF with bias: 0.00202036 -0.00721393 -0.111852 0.00125268 -0.000298098 0.0226167[0m
+[0m[INFO] [1795596155.505901428, 168.015000000]: initialization is done, Frame[880], 120.440000[0m
+[0m[INFO] [1795596155.785653303, 168.295000000]: create new KF[64] bias(acc gyros):0.00202036,-0.00721393,-0.111852,0.00125268,-0.000298098,0.0226167[0m
+[0m[INFO] [1795596155.888286803, 168.395000000]: Fail to track with motion model![0m
+[0m[INFO] [1795596158.328080887, 170.835000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596160.618478222, 173.115000000]: try to initialize[0m
+[0m[INFO] [1795596160.621439597, 173.115000000]: fail to initialize, Frame[899], 122.995000[0m
+[0m[INFO] [1795596160.640405763, 173.135000000]: try to initialize[0m
+[0m[INFO] [1795596160.640928305, 173.135000000]: create new preintegration from KF with bias: 0.00202417 -0.00722279 -0.111848 0.00125279 -0.000298084 0.0226166[0m
+[0m[INFO] [1795596160.941444514, 173.440000000]: initialization is done, Frame[900], 123.175000[0m
+[0m[INFO] [1795596161.317535500, 173.805000000]: create new KF[66] bias(acc gyros):0.00202417,-0.00722279,-0.111848,0.00125279,-0.000298084,0.0226166[0m
+[0m[INFO] [1795596161.469398416, 173.960000000]: Fail to track with motion model![0m
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+[0m[INFO] [1795596166.159673335, 178.660000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596166.208470252, 178.710000000]: try to initialize[0m
+[0m[INFO] [1795596166.209060502, 178.710000000]: create new preintegration from KF with bias: 0.0020355 -0.00722347 -0.111845 0.00125272 -0.000298071 0.0226166[0m
+[0m[INFO] [1795596166.409372210, 178.910000000]: initialization is done, Frame[934], 127.435000[0m
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+virtual int g2o::SparseOptimizer::optimize(int, bool): 0 vertices to optimize, maybe forgot to call initializeOptimization()
+[0m[INFO] [1795596166.699818752, 179.200000000]: Fail to track with motion model![0m
+clear map: 1
+[0m[INFO] [1795596166.746689960, 179.250000000]: try to initialize[0m
+[0m[INFO] [1795596166.750069502, 179.250000000]: fail to initialize, Frame[936], 127.690000[0m
+[0m[INFO] [1795596166.770474585, 179.270000000]: try to initialize[0m
+[0m[INFO] [1795596166.771007085, 179.270000000]: create new preintegration from KF with bias: 0.0020355 -0.00722347 -0.111845 0.00125272 -0.000298071 0.0226166[0m
+[0m[INFO] [1795596166.901221169, 179.400000000]: initialization is done, Frame[937], 127.835000[0m
+[0m[INFO] [1795596167.628988961, 180.125000000]: create new KF[69] bias(acc gyros):0.0020355,-0.00722347,-0.111845,0.00125272,-0.000298071,0.0226166[0m
+[0m[INFO] [1795596172.855247213, 185.340000000]: create new KF[70] bias(acc gyros):0.00203592,-0.00722365,-0.111846,0.00125272,-0.000298077,0.0226165[0m
+[0m[INFO] [1795596175.332479131, 187.820000000]: create new KF[71] bias(acc gyros):0.00207445,-0.0072481,-0.112253,0.00125247,-0.000297652,0.022609[0m
+[0m[INFO] [1795596179.173014550, 191.660000000]: create new KF[72] bias(acc gyros):0.00210246,-0.00726181,-0.112562,0.00125225,-0.000297754,0.0226032[0m
+[0m[INFO] [1795596185.884503511, 198.365000000]: create new KF[73] bias(acc gyros):0.00214864,-0.00729428,-0.112962,0.00125196,-0.00029769,0.0225957[0m
+[0m[INFO] [1795596193.666263292, 206.135000000]: create new KF[74] bias(acc gyros):0.00226949,-0.00736064,-0.114649,0.00125097,-0.000297868,0.0225699[0m
+[0m[INFO] [1795596201.881305755, 214.335000000]: create new KF[75] bias(acc gyros):0.00244839,-0.00745342,-0.117531,0.00124945,-0.000298924,0.0225232[0m
+[0m[INFO] [1795596213.322300135, 225.765000000]: create new KF[76] bias(acc gyros):0.00264568,-0.00757911,-0.120675,0.00124873,-0.000298219,0.0224643[0m
+[0m[INFO] [1795596223.732560584, 236.155000000]: create new KF[77] bias(acc gyros):0.00290029,-0.00774763,-0.125701,0.00124605,-0.0002978,0.0223696[0m
+[0m[INFO] [1795596234.583577089, 247.005000000]: create new KF[78] bias(acc gyros):0.00318584,-0.00793725,-0.133492,0.00124363,-0.00029975,0.0222351[0m
+[0m[INFO] [1795596247.155532928, 259.570000000]: create new KF[79] bias(acc gyros):0.00352898,-0.0081678,-0.142872,0.00123717,-0.000296918,0.0220588[0m
+[0m[INFO] [1795596262.215544088, 274.595000000]: create new KF[80] bias(acc gyros):0.00388992,-0.00840722,-0.15552,0.0012305,-0.000303735,0.0218149[0m
+[0m[INFO] [1795596277.678832929, 290.055000000]: create new KF[81] bias(acc gyros):0.0043461,-0.00868571,-0.170615,0.00122532,-0.00030797,0.0215106[0m
+[0m[INFO] [1795596293.294986964, 305.650000000]: create new KF[82] bias(acc gyros):0.00480139,-0.00895122,-0.190814,0.001221,-0.000311058,0.0211701[0m
+[0m[INFO] [1795596305.321894469, 317.670000000]: create new KF[83] bias(acc gyros):0.00532142,-0.00927292,-0.214106,0.00121444,-0.00031955,0.0207525[0m
+[0m[INFO] [1795596305.322594053, 317.670000000]: KF[83] 164.935000 Loss Reference has beed set to KF[22] 10.875000[0m
+[0m[INFO] [1795596317.244489044, 329.565000000]: create new KF[84] bias(acc gyros):0.0059381,-0.00957315,-0.231349,0.00121029,-0.000318964,0.0204369[0m
+[0m[INFO] [1795596330.689460342, 343.010000000]: create new KF[85] bias(acc gyros):0.00657349,-0.00994426,-0.249285,0.00120108,-0.000316228,0.020108[0m
+[0m[INFO] [1795596343.299290292, 355.605000000]: create new KF[86] bias(acc gyros):0.00720655,-0.0103643,-0.270179,0.00119242,-0.000320123,0.0197518[0m
+[0m[INFO] [1795596356.723380799, 369.020000000]: create new KF[87] bias(acc gyros):0.00776695,-0.0107645,-0.286783,0.0011848,-0.000317677,0.0194238[0m
+[0m[INFO] [1795596369.761109221, 382.045000000]: create new KF[88] bias(acc gyros):0.00833613,-0.0111528,-0.308857,0.00117527,-0.000325029,0.0190186[0m
+[0m[INFO] [1795596383.999542464, 396.275000000]: create new KF[89] bias(acc gyros):0.00906689,-0.0115578,-0.327433,0.00116841,-0.000325496,0.0186576[0m
+[0m[INFO] [1795596397.282991512, 409.550000000]: create new KF[90] bias(acc gyros):0.00962114,-0.0119202,-0.346401,0.00116382,-0.000332908,0.0182918[0m
+[0m[INFO] [1795596412.147156463, 424.400000000]: create new KF[91] bias(acc gyros

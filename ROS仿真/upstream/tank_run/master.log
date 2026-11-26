@@ -1,0 +1,31 @@
+WARNING: Package name "ORB_DVL2" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+... logging to /root/.ros/log/7e0df520-e8aa-11f1-a736-aef1a824d2f8/roslaunch-058a2b3462ce-2978.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;roscore
+[1mstarted roslaunch server http://localhost:46599/[0m
+ros_comm version 1.17.4
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+
+auto-starting new master
+[1mprocess[master]: started with pid [2990][0m
+[1mROS_MASTER_URI=http://localhost:11321/[0m
+]2;roscore http://localhost:11321/
+[1msetting /run_id to 7e0df520-e8aa-11f1-a736-aef1a824d2f8[0m
+[1mprocess[rosout-1]: started with pid [3002][0m
+started core service [/rosout]
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

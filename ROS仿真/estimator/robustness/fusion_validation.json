@@ -1,0 +1,16 @@
+{
+  "scenes_bag_sha256": {
+    "cave": "5e7173f5cbd4884914bda2628d57cb5fdeb7cd4dcc8a5b8619772e62fb036860",
+    "wreck": "93afc6498c9192827fed4e1b816cfeeafbba07ad6f3b89a388b8637562f65016"
+  },
+  "paired_input_trials_per_scene": 88,
+  "sensor_cases": 20,
+  "method_score_rows": 352,
+  "validated_archive_rows": 40,
+  "max_absolute_difference_vs_archived_metrics": 0,
+  "regression_tolerance": 1e-07,
+  "trajectory_series_including_two_truth_routes": 354,
+  "trajectory_samples": 168842,
+  "imu_dropout_score_rows_empty_rmse_40s_gap": 16,
+  "estimator_input": "Gazebo IMU, per-beam DVL and stereo-derived body velocity. Truth poses used only for scoring; startup pose fixed."
+}

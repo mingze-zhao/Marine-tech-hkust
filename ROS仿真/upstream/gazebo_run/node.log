@@ -1,0 +1,83 @@
+Input sensor was set to: Stereo-DVL
+
+Loading ORB Vocabulary. This could take a while...
+Vocabulary loaded!
+
+Creation of new map with id: 0
+P1: 200
+P2: 400
+correlation_window_size: 15
+disp12MaxDiff: 0
+disparity_range: 64
+min_disparity: 0
+prefilter_cap: 31
+prefilter_size: 9
+speckle_range: 1
+speckle_size: 1000
+texture_threshold: 1000
+uniqueness_ratio: 30
+Seq. Name: 
+
+Camera Parameters: 
+set image scale: 1
+- Camera: Pinhole
+- fx: 320
+- fy: 320
+- cx: 319.5
+- cy: 179.5
+- k1: 0
+- k2: 0
+- p1: 0
+- p2: 0
+- fps: 8
+- color order: BGR (ignored if grayscale)
+
+Depth Threshold (Close/Far Points): 5.6
+
+ORB Extractor Parameters: 
+- Number of Features: 1000
+- Scale Levels: 8
+- Scale Factor: 1.2
+- Initial Fast Threshold: 15
+- Minimum Fast Threshold: 3
+
+DVL beam orientation Alpha: [-1.0471976;
+ -1.0471976;
+ -1.0471976;
+ -1.0471976]
+DVL beam orientation Beta: [3.1415927;
+ 0;
+ -1.5707964;
+ -1.5707964]
+Left camera to Imu Transform (Tbc): 
+[]
+
+IMU frequency: 50 Hz
+IMU gyro noise: 0.001 rad/s/sqrt(Hz)
+IMU gyro walk: 1e-05 rad/s^2/sqrt(Hz)
+IMU accelerometer noise: 0.01 m/s^2/sqrt(Hz)
+IMU accelerometer walk: 0.0001 m/s^3/sqrt(Hz)
+
+DVL beam orientation Alpha: [-1.0471976;
+ -1.0471976;
+ -1.0471976;
+ -1.0471976]
+DVL beam orientation Beta: [3.1415927;
+ 0;
+ -1.5707964;
+ -1.5707964]
+Left camera to Imu Transform (Tbc): 
+[]
+
+IMU frequency: 50 Hz
+IMU gyro noise: 0.001 rad/s/sqrt(Hz)
+IMU gyro walk: 1e-05 rad/s^2/sqrt(Hz)
+IMU accelerometer noise: 0.01 m/s^2/sqrt(Hz)
+IMU accelerometer walk: 0.0001 m/s^3/sqrt(Hz)
+Optimizer.visual_lamda: 1
+Optimizer.DVL_lamda: 1
+Optimizer.DVL_lamda_debug: 1
+Optimizer.DVL_func: 1
+[31m[ERROR] [1795595466.338240886, 57.710000000]: Tried to advertise a service that is already advertised in this node [/aqua_native/compressed/set_parameters][0m
+[31m[ERROR] [1795595665.605950256, 256.555000000]: couldn't resolve publisher host [sim][0m
+[31m[ERROR] [1795595665.615822048, 256.555000000]: couldn't resolve publisher host [sim][0m

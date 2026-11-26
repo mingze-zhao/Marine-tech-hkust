@@ -1,0 +1,84 @@
+{
+  "bag_sha256": "5e7173f5cbd4884914bda2628d57cb5fdeb7cd4dcc8a5b8619772e62fb036860",
+  "sim_span_s": [
+    0.005,
+    97.955
+  ],
+  "gt_xyz_travel_m": 46.52866616981259,
+  "gt_xyz_min_m": [
+    0.0,
+    -10.067916538,
+    2.0
+  ],
+  "gt_xyz_max_m": [
+    17.211966289,
+    0.730259773,
+    7.6554207568
+  ],
+  "n_imu": 4879,
+  "n_dvl": 980,
+  "n_gt": 1960,
+  "n_stereo_pairs": 516,
+  "visual_window": {
+    "reference": {
+      "accepted": 133,
+      "total": 144
+    },
+    "degraded": {
+      "accepted": 28,
+      "total": 144
+    }
+  },
+  "expected_imu_ticks": 2000,
+  "beam_counts_in_window": {
+    "nominal": {
+      "4": 400
+    },
+    "camera_degraded": {
+      "4": 400
+    },
+    "camera_off": {
+      "4": 400
+    },
+    "dvl_radial_noise": {
+      "4": 400
+    },
+    "dvl_off": {},
+    "imu_white_noise": {
+      "4": 400
+    },
+    "imu_off": {
+      "4": 400
+    },
+    "imu_bias": {
+      "4": 400
+    },
+    "camera_and_dvl_off": {},
+    "dvl_off_and_imu_bias": {},
+    "clear_fore_aft": {
+      "2": 400
+    },
+    "clear_port_starboard": {
+      "2": 400
+    },
+    "degraded_fore_aft": {
+      "2": 400
+    },
+    "degraded_port_starboard": {
+      "2": 400
+    }
+  },
+  "window_s": [
+    45.0,
+    85.0
+  ],
+  "cases": 14,
+  "valid_beams_whole_mission": {
+    "4": 980
+  },
+  "valid_beam_range_percentiles_0_50_100_m": [
+    0.9910483956336975,
+    1.6468952298164368,
+    2.398527145385742
+  ]
+}

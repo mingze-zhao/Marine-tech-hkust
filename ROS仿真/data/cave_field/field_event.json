@@ -1,0 +1,19 @@
+{
+  "image": "frame_006927.png",
+  "camera_elapsed_s": 1385.8523423671722,
+  "dvl_elapsed_s": 1385.835508859,
+  "image_minus_dvl_ms": 16.83350817233986,
+  "beam_data_good": [
+    1,
+    0,
+    1,
+    0
+  ],
+  "valid_bottom_radial_m_s": [
+    0.002,
+    null,
+    0.1125,
+    null
+  ],
+  "velocityInstFlag": 0
+}

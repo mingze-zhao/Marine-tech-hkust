@@ -1,0 +1,93 @@
+{
+  "site": "DTU Aqua Copenhagen Cannon",
+  "mesh_source": "Cannon.glb, original embedded photographic texture",
+  "coordinate_assumption": "glTF Y-up to Gazebo Z-up, one source unit interpreted as one local meter, physical scale not independently checked",
+  "original_triangle_count": 656941,
+  "collision_triangle_count": 656941,
+  "images": {
+    "cannon_site.jpg": {
+      "topic": "/site_overview/image_raw/compressed",
+      "stamp_s": 134.485,
+      "frame_id": "site_overview_optical_frame"
+    },
+    "cannon_left.jpg": {
+      "topic": "/camera/left/image_raw/compressed",
+      "stamp_s": 135.015,
+      "frame_id": "left_optical_frame"
+    },
+    "cannon_right.jpg": {
+      "topic": "/camera/right/image_raw/compressed",
+      "stamp_s": 135.16,
+      "frame_id": "right_optical_frame"
+    },
+    "cannon_observer.jpg": {
+      "topic": "/observer/image_raw/compressed",
+      "stamp_s": 135.23,
+      "frame_id": "observer_optical_frame"
+    }
+  },
+  "dvl": {
+    "stamp_s": 135.405,
+    "frame_id": "base_link",
+    "channels": {
+      "radial_velocity": [
+        -0.015046,
+        null,
+        null,
+        null
+      ],
+      "range": [
+        1.222223,
+        null,
+        null,
+        null
+      ],
+      "valid": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "directions": [
+      [
+        0.5,
+        0.0,
+        -0.8660253882408142
+      ],
+      [
+        -0.5,
+        0.0,
+        -0.8660253882408142
+      ],
+      [
+        0.0,
+        0.5,
+        -0.8660253882408142
+      ],
+      [
+        0.0,
+        -0.5,
+        -0.8660253882408142
+      ]
+    ],
+    "names_on_next_sweep": [
+      "DTU_Cannon::scan::measured_triangles",
+      "none",
+      "none",
+      "none"
+    ],
+    "units": {
+      "range": "m",
+      "radial_velocity": "m/s"
+    }
+  },
+  "truth": {
+    "stamp_s": 135.555,
+    "xyz_m": [
+      -0.03887650239654395,
+      0.0,
+      2.0
+    ]
+  }
+}

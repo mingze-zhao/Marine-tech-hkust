@@ -1,0 +1,56 @@
+{
+  "site": "Veliko Okence",
+  "route": "2022-02-26 observed diving survey line 0\u21925\u21920, simulated walls",
+  "cave_left.jpg": {
+    "stamp_s": 35.655,
+    "frame": "left_optical_frame",
+    "topic": "/camera/left/image_raw/compressed"
+  },
+  "cave_observer.jpg": {
+    "stamp_s": 36.02,
+    "frame": "observer_optical_frame",
+    "topic": "/observer/image_raw/compressed"
+  },
+  "cave_right.jpg": {
+    "stamp_s": 36.155,
+    "frame": "right_optical_frame",
+    "topic": "/camera/right/image_raw/compressed"
+  },
+  "cave_overview.jpg": {
+    "stamp_s": 36.185,
+    "frame": "site_overview_optical_frame",
+    "topic": "/site_overview/image_raw/compressed"
+  },
+  "dvl": {
+    "stamp_s": 36.305,
+    "channels": {
+      "radial_velocity": [
+        0.30628058314323425,
+        -0.2963002026081085,
+        -0.001111505669541657,
+        -0.0021022597793489695
+      ],
+      "range": [
+        1.8240885734558105,
+        2.133821964263916,
+        1.6616889238357544,
+        1.9503687620162964
+      ],
+      "valid": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "entities_next_sweep": "Veliko_Okence::surveyed_line_procedural_walls::passage,Veliko_Okence::surveyed_line_procedural_walls::passage,Veliko_Okence::surveyed_line_procedural_walls::passage,Veliko_Okence::surveyed_line_procedural_walls::passage"
+  },
+  "truth": {
+    "stamp_s": 36.455,
+    "xyz_m": [
+      13.708577165600001,
+      -7.123693916400001,
+      7.3694512882
+    ]
+  }
+}

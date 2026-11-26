@@ -1,0 +1,40 @@
+{
+  "window_s": [
+    45.0,
+    85.0
+  ],
+  "camera_off": "withhold both images",
+  "dvl_noise_sigma_m_s": 0.1,
+  "imu_accel_noise_sigma_m_s2": 0.1,
+  "imu_gyro_noise_sigma_deg_s": 0.5,
+  "noise_seed": 5220,
+  "imu_bias_accel_m_s2": [
+    0.06,
+    -0.04,
+    0.025
+  ],
+  "imu_bias_gyro_deg_s": [
+    0.1,
+    -0.12,
+    0.2
+  ],
+  "dvl_off": "withhold all beam messages",
+  "partial_ids": [
+    2,
+    3
+  ],
+  "imu_gap_events": {
+    "imu_off": [
+      {
+        "t_s": 45.24,
+        "event": "imu_stale",
+        "last_imu_s": 44.985
+      },
+      {
+        "t_s": 85.005,
+        "event": "imu_resumed_with_gap",
+        "unintegrated_s": 39.8
+      }
+    ]
+  }
+}

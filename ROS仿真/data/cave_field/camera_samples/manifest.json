@@ -1,0 +1,50 @@
+[
+  {
+    "file": "frame_000181.png",
+    "stamp_s": "1372687244.817969",
+    "elapsed_s": 36.184,
+    "crc32": "7e6c0854"
+  },
+  {
+    "file": "frame_000911.png",
+    "stamp_s": "1372687390.817652",
+    "elapsed_s": 182.184,
+    "crc32": "160a971a"
+  },
+  {
+    "file": "frame_002200.png",
+    "stamp_s": "1372687648.618194",
+    "elapsed_s": 439.984,
+    "crc32": "37e11f1f"
+  },
+  {
+    "file": "frame_003664.png",
+    "stamp_s": "1372687941.677825",
+    "elapsed_s": 733.044,
+    "crc32": "e3f40a1a"
+  },
+  {
+    "file": "frame_004999.png",
+    "stamp_s": "1372688208.677575",
+    "elapsed_s": 1000.044,
+    "crc32": "ad11cc7e"
+  },
+  {
+    "file": "frame_006190.png",
+    "stamp_s": "1372688447.086542",
+    "elapsed_s": 1238.453,
+    "crc32": "5f806bdf"
+  },
+  {
+    "file": "frame_006927.png",
+    "stamp_s": "1372688594.486130",
+    "elapsed_s": 1385.852,
+    "crc32": "a49aea70"
+  },
+  {
+    "file": "frame_008723.png",
+    "stamp_s": "1372688953.686997",
+    "elapsed_s": 1745.053,
+    "crc32": "4cf6bc6e"
+  }
+]

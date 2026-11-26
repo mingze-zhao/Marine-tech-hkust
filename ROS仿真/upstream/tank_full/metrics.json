@@ -1,0 +1,15 @@
+{
+  "input": "public short_test.bag",
+  "estimates": 226,
+  "ground_truth": 300,
+  "exact_time_matches": 226,
+  "relative_to_first_match": true,
+  "scale": 1.0,
+  "duration_scored_s": 11.249923467636108,
+  "start_time_s": 1652274614.4857125,
+  "last_time_s": 1652274625.735636,
+  "position_rmse_m": 0.02359973460373478,
+  "orientation_rmse_deg": 0.7304640504631359,
+  "estimated_end_to_end_m": 1.1762443017041164,
+  "ground_truth_end_to_end_m": 1.2056963589449554
+}

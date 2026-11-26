@@ -1,0 +1,41 @@
+name: isdn5220-ros
+services:
+  sim:
+    image: isdn5220-noetic-gazebo:local
+    build: .
+    platform: linux/amd64
+    container_name: isdn5220-ros-sim
+    init: true
+    hostname: sim
+    environment:
+      ROS_MASTER_URI: http://sim:11311
+      ROS_HOSTNAME: sim
+      ROS_HOME: /work/ros
+      DISPLAY: ':99'
+      LIBGL_ALWAYS_SOFTWARE: '1'
+      GAZEBO_MODEL_DATABASE_URI: ''
+      GAZEBO_WATER: ${GAZEBO_WATER:-clear}
+      DVL_SCENARIO: ${DVL_SCENARIO:-fore_aft}
+    volumes:
+      - .:/sim:ro
+      - work:/work
+      - ./results:/results
+    ports:
+      - '127.0.0.1:8522:8522'
+    shm_size: 512mb
+    command: bash /sim/launch.sh
+    logging:
+      options: {max-size: '10m', max-file: '2'}
+  cave-replay:
+    image: isdn5220-noetic-gazebo:local
+    platform: linux/amd64
+    volumes:
+      - ./cave_view/published:/replay:ro
+    ports:
+      - '127.0.0.1:8523:8523'
+    command: python3 -m http.server 8523 --directory /replay
+networks:
+  default:
+    name: isdn5220-ros
+volumes:
+  work: {}

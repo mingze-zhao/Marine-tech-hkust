@@ -1,0 +1,354 @@
+{
+  "window_s": [
+    45,
+    85
+  ],
+  "seed": 5220,
+  "order": {
+    "dvl": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "imu": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "camera_counts": "Timestamped stereo-frontend events include rejected measurements.",
+  "noise": "RMS of sample-by-sample component differences. The four radial input channels are checked before the valid-beam gate.",
+  "scenes": {
+    "wreck": {
+      "window_counts": {
+        "imu": 2000,
+        "dvl": 400,
+        "visual_velocity": 320
+      },
+      "outages": {
+        "nominal": {
+          "removed": {
+            "imu": 0,
+            "dvl": 0,
+            "visual_velocity": 0
+          }
+        },
+        "camera_off": {
+          "removed": {
+            "imu": 0,
+            "dvl": 0,
+            "visual_velocity": 320
+          }
+        },
+        "dvl_off": {
+          "removed": {
+            "imu": 0,
+            "dvl": 400,
+            "visual_velocity": 0
+          }
+        },
+        "imu_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 0,
+            "visual_velocity": 0
+          }
+        },
+        "camera_dvl_off": {
+          "removed": {
+            "imu": 0,
+            "dvl": 400,
+            "visual_velocity": 320
+          }
+        },
+        "camera_imu_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 0,
+            "visual_velocity": 320
+          }
+        },
+        "dvl_imu_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 400,
+            "visual_velocity": 0
+          }
+        },
+        "all_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 400,
+            "visual_velocity": 320
+          }
+        }
+      },
+      "beam_masks": {
+        "nominal": {
+          "messages": 400,
+          "valid_observations_per_beam": [
+            400,
+            400,
+            400,
+            400
+          ],
+          "total_valid_observations": 1600,
+          "histogram_of_valid_beams_per_message": {
+            "4": 400
+          },
+          "observations_suppressed": 0
+        },
+        "fore_aft": {
+          "messages": 400,
+          "valid_observations_per_beam": [
+            400,
+            400,
+            0,
+            0
+          ],
+          "total_valid_observations": 800,
+          "histogram_of_valid_beams_per_message": {
+            "2": 400
+          },
+          "observations_suppressed": 800
+        },
+        "port_starboard": {
+          "messages": 400,
+          "valid_observations_per_beam": [
+            0,
+            0,
+            400,
+            400
+          ],
+          "total_valid_observations": 800,
+          "histogram_of_valid_beams_per_message": {
+            "2": 400
+          },
+          "observations_suppressed": 800
+        }
+      },
+      "noise": {
+        "low": {
+          "dvl_radial_rms_m_s": [
+            0.03062406899392683,
+            0.0310909729709955,
+            0.03037179821193974,
+            0.030154145133610574
+          ],
+          "imu_accel_rms_m_s2": [
+            0.029772768849495333,
+            0.03033900527650561,
+            0.030294882436898072
+          ],
+          "imu_gyro_rms_deg_s": [
+            0.14931799400147167,
+            0.15075727528025676,
+            0.15319719051662406
+          ]
+        },
+        "mid": {
+          "dvl_radial_rms_m_s": [
+            0.10208022997975605,
+            0.10363657656998498,
+            0.10123932737313246,
+            0.10051381711203528
+          ],
+          "imu_accel_rms_m_s2": [
+            0.09924256283165106,
+            0.10113001758835202,
+            0.10098294145632683
+          ],
+          "imu_gyro_rms_deg_s": [
+            0.4977266466715722,
+            0.5025242509341891,
+            0.5106573017220803
+          ]
+        },
+        "high": {
+          "dvl_radial_rms_m_s": [
+            0.30624068993926823,
+            0.3109097297099549,
+            0.3037179821193973,
+            0.30154145133610577
+          ],
+          "imu_accel_rms_m_s2": [
+            0.2977276884949529,
+            0.3033900527650561,
+            0.30294882436898074
+          ],
+          "imu_gyro_rms_deg_s": [
+            1.4931799400147185,
+            1.507572752802567,
+            1.5319719051662402
+          ]
+        }
+      }
+    },
+    "cave": {
+      "window_counts": {
+        "imu": 2000,
+        "dvl": 400,
+        "visual_velocity": 144
+      },
+      "outages": {
+        "nominal": {
+          "removed": {
+            "imu": 0,
+            "dvl": 0,
+            "visual_velocity": 0
+          }
+        },
+        "camera_off": {
+          "removed": {
+            "imu": 0,
+            "dvl": 0,
+            "visual_velocity": 144
+          }
+        },
+        "dvl_off": {
+          "removed": {
+            "imu": 0,
+            "dvl": 400,
+            "visual_velocity": 0
+          }
+        },
+        "imu_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 0,
+            "visual_velocity": 0
+          }
+        },
+        "camera_dvl_off": {
+          "removed": {
+            "imu": 0,
+            "dvl": 400,
+            "visual_velocity": 144
+          }
+        },
+        "camera_imu_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 0,
+            "visual_velocity": 144
+          }
+        },
+        "dvl_imu_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 400,
+            "visual_velocity": 0
+          }
+        },
+        "all_off": {
+          "removed": {
+            "imu": 2000,
+            "dvl": 400,
+            "visual_velocity": 144
+          }
+        }
+      },
+      "beam_masks": {
+        "nominal": {
+          "messages": 400,
+          "valid_observations_per_beam": [
+            400,
+            400,
+            400,
+            400
+          ],
+          "total_valid_observations": 1600,
+          "histogram_of_valid_beams_per_message": {
+            "4": 400
+          },
+          "observations_suppressed": 0
+        },
+        "fore_aft": {
+          "messages": 400,
+          "valid_observations_per_beam": [
+            400,
+            400,
+            0,
+            0
+          ],
+          "total_valid_observations": 800,
+          "histogram_of_valid_beams_per_message": {
+            "2": 400
+          },
+          "observations_suppressed": 800
+        },
+        "port_starboard": {
+          "messages": 400,
+          "valid_observations_per_beam": [
+            0,
+            0,
+            400,
+            400
+          ],
+          "total_valid_observations": 800,
+          "histogram_of_valid_beams_per_message": {
+            "2": 400
+          },
+          "observations_suppressed": 800
+        }
+      },
+      "noise": {
+        "low": {
+          "dvl_radial_rms_m_s": [
+            0.030624068993926834,
+            0.0310909729709955,
+            0.03037179821193974,
+            0.030154145133610574
+          ],
+          "imu_accel_rms_m_s2": [
+            0.029772768849495344,
+            0.03033900527650561,
+            0.030294882436898072
+          ],
+          "imu_gyro_rms_deg_s": [
+            0.14931799400147167,
+            0.15075727528025673,
+            0.153197190516624
+          ]
+        },
+        "mid": {
+          "dvl_radial_rms_m_s": [
+            0.10208022997975605,
+            0.10363657656998498,
+            0.10123932737313246,
+            0.10051381711203526
+          ],
+          "imu_accel_rms_m_s2": [
+            0.09924256283165106,
+            0.10113001758835202,
+            0.10098294145632683
+          ],
+          "imu_gyro_rms_deg_s": [
+            0.4977266466715722,
+            0.5025242509341891,
+            0.5106573017220803
+          ]
+        },
+        "high": {
+          "dvl_radial_rms_m_s": [
+            0.30624068993926823,
+            0.3109097297099549,
+            0.3037179821193973,
+            0.30154145133610577
+          ],
+          "imu_accel_rms_m_s2": [
+            0.2977276884949529,
+            0.3033900527650561,
+            0.30294882436898074
+          ],
+          "imu_gyro_rms_deg_s": [
+            1.4931799400147185,
+            1.507572752802567,
+            1.5319719051662402
+          ]
+        }
+      }
+    }
+  }
+}

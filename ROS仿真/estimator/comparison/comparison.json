@@ -1,0 +1,29 @@
+{
+  "bag": "nominal.bag",
+  "interval": [
+    45.0,
+    85.0
+  ],
+  "paired_beam_counts": {
+    "fore_aft": {
+      "2": 400
+    },
+    "port_starboard": {
+      "2": 400
+    }
+  },
+  "imu": 4801,
+  "stereo_pairs": 758,
+  "gt": 1920,
+  "input_pixel_method": "Gray left/right: Gaussian blur sigma=2.4 px, contrast 0.09 towards gray 103, independent read noise sigma=2.5 intensity; only during [45,85) s.",
+  "visual_window": {
+    "reference": {
+      "accepted": 320,
+      "total": 320
+    },
+    "degraded": {
+      "accepted": 266,
+      "total": 320
+    }
+  }
+}

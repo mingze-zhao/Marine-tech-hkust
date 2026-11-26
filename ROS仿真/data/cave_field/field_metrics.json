@@ -1,0 +1,58 @@
+{
+  "odometry_samples": 21843,
+  "odometry_duration_s": 1954.781388045,
+  "odometry_xyz_path_length_m": 531.4399101014774,
+  "odometry_horizontal_path_length_m": 520.1769202079331,
+  "odometry_end_to_start_displacement_m": 7.789752902578368,
+  "odometry_xyz_min_m": [
+    -107.287875337,
+    -2.59486644948,
+    2.24773567527
+  ],
+  "odometry_xyz_max_m": [
+    -0.00105838548651,
+    81.3746170016,
+    19.1923389499
+  ],
+  "pressure_depth_range_m": [
+    1.17820906639,
+    18.25141716
+  ],
+  "pressure_samples": 19553,
+  "dvl_packets": 5564,
+  "good_beam_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 6,
+    "3": 763,
+    "4": 4795
+  },
+  "instrument_speed_validity_by_good_beam_count": {
+    "2": {
+      "valid": 0,
+      "invalid": 6
+    },
+    "3": {
+      "valid": 675,
+      "invalid": 88
+    },
+    "4": {
+      "valid": 4407,
+      "invalid": 388
+    }
+  },
+  "two_good_beam_events_s": [
+    36.208730473,
+    182.170817496,
+    203.692041118,
+    1238.390638148,
+    1240.503887725,
+    1385.835508859
+  ],
+  "other_sensor_samples": {
+    "imu_adis": 19965,
+    "imu_xsens_mti": 19553,
+    "sonar_micron": 45599,
+    "sonar_seaking": 97501
+  }
+}

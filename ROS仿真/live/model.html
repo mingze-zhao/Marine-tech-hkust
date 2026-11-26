@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cannon 沉船 · 实地三维重建</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0d1e24;color:#eff2ec;font:16px/1.5 system-ui}main{max-width:1200px;margin:auto;padding:20px 4vw}h1{margin:10px 0 0}p{color:#bbd0cf;margin:.4em 0}a{color:#8edccb}model-viewer{width:100%;height:70vh;min-height:330px;background:#233638;border-radius:8px;margin:14px 0}small{color:#a8bfbe}</style>
+<script type="module" src="/vendor/model-viewer.min.js"></script>
+<main><a href="/">返回 ROS 航行实验</a><h1>Cannon 沉船 · 实地三维重建</h1><p>哥本哈根附近，2025 年 6 月采集，约 11 米水深。拖动旋转，滚动缩放。</p>
+<model-viewer src="/cannon.glb" alt="Cannon 沉船水下现场重建" camera-controls touch-action="pan-y" shadow-intensity="0" exposure="1" camera-orbit="25deg 40deg auto"></model-viewer>
+<small id="status">正在本地加载模型…</small> · <a href="https://doi.org/10.5281/zenodo.19592377">DTU Aqua 等 · 数据与出处</a></main>
+<script>const model=document.querySelector('model-viewer'),label=document.getElementById('status');model.addEventListener('load',()=>{label.textContent='模型已加载'});model.addEventListener('error',()=>{label.textContent='模型加载失败，请刷新重试'});</script></html>

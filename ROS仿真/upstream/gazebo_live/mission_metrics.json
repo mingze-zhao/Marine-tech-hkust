@@ -1,0 +1,14 @@
+{
+  "input": "Gazebo /AQUA_SLAM/camera_pose and /ground_truth/odom",
+  "association": "linear position interpolation and Slerp of body truth at estimated image time",
+  "alignment": "single rigid transform at first estimated left camera pose, fixed metric scale",
+  "estimated_timestamps": 883,
+  "first_time_s": 6.0,
+  "last_time_s": 124.935,
+  "maximum_estimate_gap_s": 0.5950000000000024,
+  "position_rmse_m": 22.593824010798155,
+  "orientation_rmse_deg": 79.92878617059424,
+  "end_position_error_m": 41.06738736275931,
+  "estimated_end_to_end_m": 41.02864617701606,
+  "truth_end_to_end_m": 0.05268462117890398
+}

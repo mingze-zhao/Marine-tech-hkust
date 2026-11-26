@@ -1,0 +1,65 @@
+{
+  "parameters_by_type_then_level": {
+    "read_noise": {
+      "low": [
+        1.0,
+        0.0,
+        2.0
+      ],
+      "mid": [
+        1.0,
+        0.0,
+        8.0
+      ],
+      "high": [
+        1.0,
+        0.0,
+        20.0
+      ]
+    },
+    "visibility": {
+      "low": [
+        0.65,
+        0.6,
+        1.0
+      ],
+      "mid": [
+        0.3,
+        1.4,
+        1.8
+      ],
+      "high": [
+        0.09,
+        2.4,
+        2.5
+      ]
+    }
+  },
+  "parameter_order": [
+    "contrast_transmission",
+    "gaussian_blur_sigma_px",
+    "read_noise_sigma_8bit"
+  ],
+  "window_seconds": [
+    45.0,
+    85.0
+  ],
+  "seeds": [
+    5220,
+    5221,
+    5222
+  ],
+  "gray_veiling_light": 103,
+  "noise": "numpy RandomState, independent draws for left then right; shared per seed across conditions",
+  "version": {
+    "OpenCV": "4.2.0",
+    "numpy": "1.17.4"
+  },
+  "hashes": {
+    "wreck": "93afc6498c9192827fed4e1b816cfeeafbba07ad6f3b89a388b8637562f65016",
+    "cave": "5e7173f5cbd4884914bda2628d57cb5fdeb7cd4dcc8a5b8619772e62fb036860"
+  },
+  "velocity_quality": "Accepted estimates only, compared with truth body velocity at camera lever arm using linear time interpolation",
+  "nominal_psnr": "Perfect identity, PSNR infinite and CSV left empty",
+  "scope": "Exact-record paired pixels and frontend; uncalibrated synthetic optical perturbations"
+}
